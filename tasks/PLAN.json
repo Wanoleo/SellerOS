@@ -1,0 +1,1181 @@
+{
+  "T-001": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "verify"
+        ]
+      }
+    ]
+  },
+  "T-002": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-001"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/test_app.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-003": {
+    "owner": "B",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-001"
+    ],
+    "checks": [
+      {
+        "cwd": "web",
+        "argv": [
+          "@npm",
+          "test",
+          "--",
+          "--run"
+        ]
+      },
+      {
+        "cwd": "web",
+        "argv": [
+          "@npm",
+          "run",
+          "build"
+        ]
+      }
+    ]
+  },
+  "T-004": {
+    "owner": "C",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-002"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "test"
+        ]
+      }
+    ]
+  },
+  "T-005": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-002"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/domain",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-006": {
+    "owner": "C",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-004"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/security",
+          "-q"
+        ]
+      },
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "test"
+        ]
+      }
+    ]
+  },
+  "T-007": {
+    "owner": "C",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-001"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "verify"
+        ]
+      }
+    ]
+  },
+  "T-008": {
+    "owner": "A",
+    "priority": "P0",
+    "human": true,
+    "deps": [],
+    "checks": []
+  },
+  "T-009": {
+    "owner": "C",
+    "priority": "P0",
+    "human": true,
+    "deps": [],
+    "checks": []
+  },
+  "T-010": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-005"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/trust/test_normalize.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-011": {
+    "owner": "C",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-004",
+      "T-010"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/trust/test_statement_csv.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-012": {
+    "owner": "C",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-013",
+      "T-011"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/trust/test_statement_sms.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-013": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-002"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/llm",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-014": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-013",
+      "T-010"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/evidence",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-015": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-010",
+      "T-005"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/trust/test_reconcile.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-016": {
+    "owner": "C",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-015",
+      "T-004"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/trust/test_allocation.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-017": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-014",
+      "T-015"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/trust/test_duplicates.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-018": {
+    "owner": "A",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-014"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/trust/test_tamper.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-019": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-016",
+      "T-017"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/graph",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-020": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-019",
+      "T-013"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/agents/test_investigator.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-021": {
+    "owner": "C",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-016",
+      "T-006"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/security/test_dispatch_guard.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-022": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-020"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/agents/test_drafts.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-023": {
+    "owner": "C",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-004",
+      "T-006"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/catalog",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-024": {
+    "owner": "C",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-023",
+      "T-005"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/orders",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-025": {
+    "owner": "C",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-004"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/channels",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-026": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-024",
+      "T-025",
+      "T-013"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/agents/test_sales.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-027": {
+    "owner": "B",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-019",
+      "T-021",
+      "T-003"
+    ],
+    "checks": [
+      {
+        "cwd": "web",
+        "argv": [
+          "@npm",
+          "test",
+          "--",
+          "--run"
+        ]
+      },
+      {
+        "cwd": "web",
+        "argv": [
+          "@npx",
+          "playwright",
+          "test"
+        ]
+      }
+    ]
+  },
+  "T-028": {
+    "owner": "B",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-020",
+      "T-022",
+      "T-026",
+      "T-027"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "e2e-golden"
+        ]
+      }
+    ]
+  },
+  "T-029": {
+    "owner": "C",
+    "priority": "P0",
+    "human": true,
+    "deps": [
+      "T-028",
+      "T-009"
+    ],
+    "checks": []
+  },
+  "T-030": {
+    "owner": "C",
+    "priority": "P0",
+    "human": true,
+    "deps": [
+      "T-029"
+    ],
+    "checks": []
+  },
+  "T-031": {
+    "owner": "A",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-026",
+      "T-013"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/agents/test_sales_voice.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-032": {
+    "owner": "A",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-026"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/orders/test_negotiation.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-033": {
+    "owner": "A",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-026"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/agents/test_sales_vision.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-034": {
+    "owner": "A",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-026"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/customers",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-035": {
+    "owner": "C",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-024"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/inventory",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-036": {
+    "owner": "C",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-021",
+      "T-024"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/ops",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-037": {
+    "owner": "C",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-024",
+      "T-016"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/metrics",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-038": {
+    "owner": "A",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-037",
+      "T-013"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/agents/test_copilot.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-039": {
+    "owner": "A",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-038",
+      "T-031"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/agents/test_copilot_voice.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-040": {
+    "owner": "B",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-020",
+      "T-027"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/audit",
+          "-q"
+        ]
+      },
+      {
+        "cwd": "web",
+        "argv": [
+          "@npm",
+          "test",
+          "--",
+          "--run"
+        ]
+      }
+    ]
+  },
+  "T-041": {
+    "owner": "B",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-019",
+      "T-027"
+    ],
+    "checks": [
+      {
+        "cwd": "web",
+        "argv": [
+          "@npx",
+          "playwright",
+          "test",
+          "graph"
+        ]
+      }
+    ]
+  },
+  "T-042": {
+    "owner": "B",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-023",
+      "T-027"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/settings",
+          "-q"
+        ]
+      },
+      {
+        "cwd": "web",
+        "argv": [
+          "@npm",
+          "test",
+          "--",
+          "--run"
+        ]
+      }
+    ]
+  },
+  "T-043": {
+    "owner": "B",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-027",
+      "T-038"
+    ],
+    "checks": [
+      {
+        "cwd": "web",
+        "argv": [
+          "@npx",
+          "playwright",
+          "test",
+          "smoke"
+        ]
+      }
+    ]
+  },
+  "T-044": {
+    "owner": "B",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-043"
+    ],
+    "checks": [
+      {
+        "cwd": "web",
+        "argv": [
+          "@npx",
+          "playwright",
+          "test",
+          "a11y"
+        ]
+      }
+    ]
+  },
+  "T-045": {
+    "owner": "C",
+    "priority": "P2",
+    "human": false,
+    "deps": [
+      "T-026"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/channels/test_whatsapp_contract.py",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-046": {
+    "owner": "B",
+    "priority": "P1",
+    "human": true,
+    "deps": [
+      "T-044"
+    ],
+    "checks": []
+  },
+  "T-047": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-026",
+      "T-020"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/adversarial",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-048": {
+    "owner": "C",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-024",
+      "T-016"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/concurrency",
+          "-q",
+          "--count=20"
+        ]
+      }
+    ]
+  },
+  "T-049": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-028",
+      "T-014"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "eval"
+        ]
+      }
+    ]
+  },
+  "T-050": {
+    "owner": "B",
+    "priority": "P1",
+    "human": false,
+    "deps": [
+      "T-040"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@venv",
+          "-m",
+          "pytest",
+          "api/tests/observability",
+          "-q"
+        ]
+      }
+    ]
+  },
+  "T-051": {
+    "owner": "A",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-030",
+      "T-047"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "verify"
+        ]
+      },
+      {
+        "cwd": ".",
+        "argv": [
+          "gitleaks",
+          "detect",
+          "--no-banner"
+        ]
+      }
+    ]
+  },
+  "T-052": {
+    "owner": "B",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-029"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "setup"
+        ]
+      },
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "e2e-golden"
+        ]
+      }
+    ]
+  },
+  "T-053": {
+    "owner": "B",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-028",
+      "T-049"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/reset_demo.py"
+        ]
+      },
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "e2e-golden"
+        ]
+      }
+    ]
+  },
+  "T-054": {
+    "owner": "C",
+    "priority": "P1",
+    "human": true,
+    "deps": [
+      "T-029"
+    ],
+    "checks": []
+  },
+  "T-055": {
+    "owner": "A",
+    "priority": "P0",
+    "human": true,
+    "deps": [
+      "T-008",
+      "T-051",
+      "T-052",
+      "T-053",
+      "T-048",
+      "T-057",
+      "T-058",
+      "T-059"
+    ],
+    "checks": []
+  },
+  "T-056": {
+    "owner": "A",
+    "priority": "P0",
+    "human": true,
+    "deps": [
+      "T-055"
+    ],
+    "checks": []
+  },
+  "T-057": {
+    "owner": "C",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-007",
+      "T-028",
+      "T-047"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "verify"
+        ]
+      },
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "e2e-golden"
+        ]
+      }
+    ]
+  },
+  "T-058": {
+    "owner": "C",
+    "priority": "P0",
+    "human": false,
+    "deps": [
+      "T-048",
+      "T-028"
+    ],
+    "checks": [
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "reliability"
+        ]
+      },
+      {
+        "cwd": ".",
+        "argv": [
+          "@python",
+          "scripts/project.py",
+          "verify"
+        ]
+      }
+    ]
+  },
+  "T-059": {
+    "owner": "A",
+    "priority": "P0",
+    "human": true,
+    "deps": [
+      "T-057",
+      "T-058",
+      "T-051",
+      "T-049",
+      "T-029"
+    ],
+    "checks": []
+  }
+}
