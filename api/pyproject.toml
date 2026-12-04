@@ -2,7 +2,7 @@
 name = "selleros-api"
 version = "0.1.0"
 requires-python = ">=3.14"
-dependencies = ["fastapi", "pydantic>=2,<3", "pydantic-settings>=2,<3", "uvicorn", "Pillow==13.0.0", "cryptography>=46"]
+dependencies = ["fastapi", "pydantic>=2,<3", "pydantic-settings>=2,<3", "uvicorn", "Pillow==13.0.0", "cryptography>=50.0.2"]
 
 [build-system]
 requires = ["setuptools>=77"]
