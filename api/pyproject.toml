@@ -1,0 +1,30 @@
+[project]
+name = "selleros-api"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = ["fastapi", "pydantic>=2,<3", "pydantic-settings>=2,<3", "uvicorn", "Pillow==13.0.0", "cryptography>=46"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["api", "api.domain", "api.repo", "api.services", "api.security", "api.llm"]
+
+[tool.setuptools.package-dir]
+api = "."
+
+[project.optional-dependencies]
+dev = ["pytest", "httpx", "ruff", "mypy", "hypothesis", "pytest-repeat"]
+firebase = ["firebase-admin"]
+security = ["pip-audit==2.9.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".."]
+
+[tool.ruff]
+target-version = "py314"
+
+[tool.mypy]
+strict = true

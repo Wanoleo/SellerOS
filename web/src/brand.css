@@ -1,0 +1,104 @@
+.selleros-brand-mark {
+  display: block;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+html[data-theme] .brand-mark:has(.selleros-brand-mark),
+.signin-brand > span:has(.selleros-brand-mark) {
+  background: transparent;
+  border: 0;
+}
+.startup-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: var(--ui-bg);
+  color: var(--ui-text);
+  gap: 14px;
+}
+.startup-loader-symbol {
+  position: relative;
+  width: 108px;
+  height: 108px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 9px;
+}
+.startup-loader-symbol > span {
+  position: absolute;
+  inset: 0;
+  border-radius: 32px;
+  border: 1px solid var(--ui-line);
+  transform: rotate(12deg);
+  background: var(--ui-surface);
+  box-shadow: 0 12px 40px #20252c08;
+  animation: brand-breathe 1.8s ease-in-out infinite;
+}
+.startup-loader-symbol img {
+  position: relative;
+}
+.startup-loader strong {
+  font-size: 24px;
+  font-weight: 650;
+  letter-spacing: -1px;
+}
+.startup-loader p {
+  margin: 0;
+  color: var(--ui-muted);
+  font-size: 12px;
+}
+.startup-loader-track {
+  width: 110px;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--ui-line);
+  overflow: hidden;
+  margin-top: 16px;
+}
+.startup-loader-track i {
+  display: block;
+  height: 100%;
+  width: 45%;
+  border-radius: 3px;
+  background: #ef6b20;
+  animation: brand-progress 1.1s ease-in-out infinite;
+}
+.mouse-trail {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none !important;
+}
+@keyframes brand-breathe {
+  50% {
+    transform: rotate(0deg) scale(0.96);
+  }
+}
+@keyframes brand-progress {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(330%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .startup-loader * {
+    animation: none !important;
+  }
+  .mouse-trail {
+    display: none;
+  }
+  .startup-loader-track i {
+    width: 100%;
+  }
+}
+@media (hover: none), (pointer: coarse) {
+  .mouse-trail {
+    display: none;
+  }
+}

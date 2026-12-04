@@ -1,0 +1,16 @@
+{
+  "date_pkt": "2026-12-02",
+  "source_digest": "de0b9383e4623c9e4d812eb95188c17baef197d31c47afe7fab77a08c7753c6f",
+  "recommendation": "ready for teammate integration/review within documented scope",
+  "unit_api_passed": 432,
+  "integration_passed": 77,
+  "reliability_processes": 20,
+  "reliability_cases_per_process": 8,
+  "golden_runs_passed": 2,
+  "evaluation_passed": 60,
+  "dependency_advisory_records": 0,
+  "live_http_smoke_passed": true,
+  "live_smoke_script_sha256": "2e093cb35955314f6e5c97aef8e2dc6ce844bac169b8063b1d49b7ed92019c59",
+  "production_ready": false,
+  "sent_or_pushed": false
+}

@@ -1,0 +1,12 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Generated dependencies/tools, source-hash manifests and exact public fixture values (gitleaks 8.24 configuration)"
+paths = [ '''(^|[\\/])\.venv[\\/]''', '''(^|[\\/])\.git[\\/]''', '''(^|[\\/])__pycache__[\\/]''', '''(^|[\\/])\.local[\\/](tools|pip-audit|pip-cache|build-temp)[\\/]''', '''^evidence[\\/]audit[\\/](backend-source-manifest|remediation-source-manifest)\.json$''',
+'''^\.local[\\/]android-sdk[\\/]cmake[\\/]3\.22\.1[\\/]share[\\/]cmake-3\.22[\\/]Templates[\\/]Windows[\\/]Windows_TemporaryKey\.pfx$''',
+  '''^\.local[\\/]android-sdk[\\/]ndk[\\/]27\.1\.12297006[\\/]toolchains[\\/]llvm[\\/]prebuilt[\\/]windows-x86_64[\\/]python3[\\/]Lib[\\/]distutils[\\/]msvccompiler\.py$''',
+  '''^\.local[\\/]android-sdk[\\/]ndk[\\/]27\.1\.12297006[\\/]toolchains[\\/]llvm[\\/]prebuilt[\\/]windows-x86_64[\\/]sysroot[\\/]usr[\\/]include[\\/](linux[\\/]netfilter[\\/]nf_tables\.h|linux[\\/]nl80211\.h|unicode[\\/]ucol\.h)$''',
+  '''^\.local[\\/]gradle[\\/]jdks[\\/]eclipse_adoptium-17-amd64-windows\.2[\\/]conf[\\/]security[\\/]java\.security$''' ]
+regexTarget = "secret"
+regexes = [ '''^synthetic-emulator-only-password$''', '''^synthetic-reference-key-for-tests-only$''', '''^selleros-public-synthetic-emulator-reference-key$''', '''^selleros-synthetic-fixture-reference-key-only$''' ]

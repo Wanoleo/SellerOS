@@ -1,0 +1,194 @@
+/* Progressive glass finish; the full-width CRM layout stays in theme.css. */
+:root {
+  --glass-panel: rgb(255 255 255 / 76%);
+  --glass-solid: #fdfcff;
+  --glass-edge: rgb(255 255 255 / 90%);
+  --glass-line: rgb(136 110 178 / 14%);
+  --glass-shadow: 0 8px 26px rgb(74 45 119 / 5%);
+  --glass-highlight: rgb(255 255 255 / 95%);
+  --glass-hover: rgb(142 104 204 / 32%);
+}
+html[data-theme="dark"] {
+  --glass-panel: rgb(34 30 48 / 79%);
+  --glass-solid: #211d2d;
+  --glass-edge: rgb(223 203 255 / 17%);
+  --glass-line: rgb(191 165 230 / 15%);
+  --glass-shadow: 0 10px 30px rgb(5 3 15 / 19%);
+  --glass-highlight: rgb(223 205 255 / 14%);
+  --glass-hover: rgb(184 147 236 / 42%);
+}
+html[data-theme] .crm-shell {
+  background:
+    radial-gradient(ellipse at 80% 0%, rgb(169 133 223 / 21%), transparent 49%),
+    radial-gradient(
+      ellipse at 25% 65%,
+      rgb(122 197 208 / 14%),
+      transparent 50%
+    ),
+    #f4f3fa;
+}
+html[data-theme="dark"] .crm-shell {
+  background:
+    radial-gradient(ellipse at 85% 0%, rgb(128 77 199 / 22%), transparent 48%),
+    radial-gradient(ellipse at 20% 60%, rgb(59 138 153 / 11%), transparent 47%),
+    #12101a;
+}
+html[data-theme] .crm-workspace {
+  background: transparent;
+}
+html[data-theme]
+  .crm-shell
+  :is(
+    .analytics-panel,
+    .orders-panel,
+    .surface,
+    .focus-panel,
+    .crm-tasks,
+    .metrics-strip .metric
+  ) {
+  position: relative;
+  background: var(--glass-solid);
+  border: 1px solid var(--glass-line);
+  border-radius: 13px;
+  box-shadow:
+    var(--glass-shadow),
+    inset 0 1px 0 var(--glass-highlight),
+    inset 0 -1px 0 rgb(106 78 148 / 4%);
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease,
+    border-color 200ms ease;
+}
+html[data-theme]
+  .crm-shell
+  :is(.analytics-panel, .crm-tasks, .metrics-strip .metric)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(
+    130deg,
+    var(--glass-highlight),
+    transparent 28%,
+    transparent 75%,
+    rgb(183 157 226 / 5%)
+  );
+  opacity: 0.32;
+}
+html[data-theme] .crm-shell :is(.crm-sidebar, .crm-topbar) {
+  background: var(--glass-solid);
+  border-color: var(--glass-line);
+  box-shadow: inset 0 1px 0 var(--glass-highlight);
+}
+html[data-theme] .crm-context,
+html[data-theme] .crm-footer {
+  background: transparent;
+  border-color: var(--glass-line);
+}
+html[data-theme] .crm-shell .sidebar-nav a {
+  border: 1px solid transparent;
+  transition:
+    background 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+html[data-theme] .crm-shell .sidebar-nav a.active {
+  background: linear-gradient(
+    115deg,
+    rgb(156 117 208 / 19%),
+    rgb(189 161 227 / 10%)
+  );
+  border-color: var(--glass-line);
+  box-shadow:
+    inset 0 1px 0 var(--glass-highlight),
+    0 3px 10px rgb(95 59 148 / 5%);
+}
+html[data-theme] .crm-shell .button-primary {
+  background: linear-gradient(135deg, #9870c1, #7955a8);
+  border-color: rgb(174 136 221 / 48%);
+  border-radius: 7px;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 25%),
+    0 3px 10px rgb(112 70 164 / 16%);
+}
+html[data-theme] .crm-shell .button-outline {
+  border-radius: 7px;
+  box-shadow: inset 0 1px 0 var(--glass-highlight);
+}
+html[data-theme] .crm-shell .metric-progress {
+  height: 4px;
+  box-shadow: inset 0 1px 2px rgb(74 48 108 / 5%);
+}
+html[data-theme] .crm-shell .metric-progress > span {
+  box-shadow: 0 0 8px color-mix(in srgb, var(--metric-color) 40%, transparent);
+}
+html[data-theme] .dialog-content {
+  background: var(--glass-solid);
+  border: 1px solid var(--glass-edge);
+  box-shadow:
+    0 24px 80px rgb(14 6 30 / 25%),
+    inset 0 1px 0 var(--glass-highlight);
+}
+/* Keep the blur radius and layer count modest, with opaque fallback surfaces. */
+@supports (backdrop-filter: blur(1px)) {
+  html[data-theme]
+    .crm-shell
+    :is(
+      .analytics-panel,
+      .orders-panel,
+      .surface,
+      .focus-panel,
+      .crm-tasks,
+      .metrics-strip .metric,
+      .crm-sidebar,
+      .crm-topbar
+    ),
+  html[data-theme] .dialog-content {
+    background: var(--glass-panel);
+    backdrop-filter: blur(18px) saturate(135%);
+    -webkit-backdrop-filter: blur(18px) saturate(135%);
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  html[data-theme]
+    .crm-shell
+    :is(.analytics-panel, .crm-tasks, .metrics-strip .metric):hover {
+    transform: translateY(-2px);
+    border-color: var(--glass-hover);
+    box-shadow:
+      0 13px 32px rgb(101 65 151 / 11%),
+      inset 0 1px 0 var(--glass-highlight);
+  }
+  html[data-theme] .crm-shell .button-primary:hover:not(:disabled) {
+    background: linear-gradient(135deg, #aa83d1, #8159b3);
+    box-shadow:
+      0 5px 16px rgb(130 81 189 / 26%),
+      inset 0 1px 0 rgb(255 255 255 / 35%);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  html[data-theme]
+    .crm-shell
+    :is(
+      .analytics-panel,
+      .orders-panel,
+      .surface,
+      .focus-panel,
+      .crm-tasks,
+      .metrics-strip .metric,
+      .crm-sidebar,
+      .crm-topbar
+    ),
+  html[data-theme] .dialog-content {
+    background: var(--glass-solid);
+    backdrop-filter: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme]
+    .crm-shell
+    :is(.analytics-panel, .crm-tasks, .metrics-strip .metric):hover {
+    transform: none;
+  }
+}

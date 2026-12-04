@@ -1,0 +1,245 @@
+import type {
+  AuditPage,
+  ConversationPage,
+  GraphView,
+  MessagePage,
+  Metrics,
+  OrderPage,
+  ProductPage,
+} from "./contracts";
+
+const timestamp = new Date().toISOString();
+const earlier = (days: number) =>
+  new Date(Date.parse(timestamp) - days * 86_400_000).toISOString();
+export const names: Record<string, string> = {
+  "sara-khan": "Sara Khan",
+  "ali-ahmed": "Ali Ahmed",
+  "hira-malik": "Hira Malik",
+  "bilal-raza": "Bilal Raza",
+  "zoya-aslam": "Zoya Aslam",
+  "usman-khan": "Usman Khan",
+};
+export const previewProducts: ProductPage = {
+  next_cursor: null,
+  items: [
+    {
+      id: "chocolate-box",
+      name: "Signature chocolate box",
+      price_paisa: 500000,
+      floor_price_paisa: 470000,
+      stock: 24,
+      reserved: 6,
+      available_stock: 18,
+      low_stock: false,
+      version: 1,
+    },
+    {
+      id: "brownies",
+      name: "Fudge brownie box",
+      price_paisa: 250000,
+      floor_price_paisa: 220000,
+      stock: 12,
+      reserved: 3,
+      available_stock: 9,
+      low_stock: false,
+      version: 1,
+    },
+    {
+      id: "cookies",
+      name: "Sea salt cookies",
+      price_paisa: 150000,
+      floor_price_paisa: 130000,
+      stock: 5,
+      reserved: 3,
+      available_stock: 2,
+      low_stock: true,
+      version: 1,
+    },
+  ],
+};
+export const previewOrders: OrderPage = {
+  next_cursor: null,
+  items: [
+    {
+      id: "10488",
+      customer_id: "sara-khan",
+      items: [
+        { product_id: "chocolate-box", quantity: 2, unit_price_paisa: 500000 },
+      ],
+      total_paisa: 1000000,
+      payment_mode: "PREPAID",
+      payment_status: "CONFLICT",
+      status: "HELD",
+      version: 3,
+      evidence_version: 2,
+      confirmed_at: timestamp,
+    },
+    {
+      id: "10487",
+      customer_id: "ali-ahmed",
+      items: [{ product_id: "cookies", quantity: 3, unit_price_paisa: 150000 }],
+      total_paisa: 450000,
+      payment_mode: "PREPAID",
+      payment_status: "VERIFIED",
+      status: "READY_FOR_APPROVAL",
+      version: 4,
+      evidence_version: 1,
+      confirmed_at: timestamp,
+    },
+    {
+      id: "10486",
+      customer_id: "hira-malik",
+      items: [
+        { product_id: "brownies", quantity: 2, unit_price_paisa: 250000 },
+      ],
+      total_paisa: 500000,
+      payment_mode: "PREPAID",
+      payment_status: "AWAITING",
+      status: "CONFIRMED",
+      version: 1,
+      evidence_version: 0,
+      confirmed_at: timestamp,
+    },
+    {
+      id: "10485",
+      customer_id: "bilal-raza",
+      items: [
+        { product_id: "chocolate-box", quantity: 1, unit_price_paisa: 500000 },
+      ],
+      total_paisa: 500000,
+      payment_mode: "PREPAID",
+      payment_status: "VERIFIED",
+      status: "DISPATCHED",
+      version: 6,
+      evidence_version: 1,
+      confirmed_at: earlier(2),
+    },
+    {
+      id: "10484",
+      customer_id: "zoya-aslam",
+      items: [
+        { product_id: "chocolate-box", quantity: 2, unit_price_paisa: 500000 },
+      ],
+      total_paisa: 1000000,
+      payment_mode: "PREPAID",
+      payment_status: "VERIFIED",
+      status: "DELIVERED",
+      version: 7,
+      evidence_version: 1,
+      confirmed_at: earlier(1),
+    },
+    {
+      id: "10483",
+      customer_id: "usman-khan",
+      items: [
+        { product_id: "chocolate-box", quantity: 1, unit_price_paisa: 500000 },
+      ],
+      total_paisa: 500000,
+      payment_mode: "PREPAID",
+      payment_status: "VERIFIED",
+      status: "DELIVERED",
+      version: 7,
+      evidence_version: 1,
+      confirmed_at: timestamp,
+    },
+  ],
+};
+export const previewMetrics: Metrics = {
+  order_count: 6,
+  pending_payment_count: 2,
+  pending_payment_paisa: 1500000,
+  held_count: 1,
+  held_value_paisa: 1000000,
+  fulfilled_revenue_paisa: 2000000,
+  profit_paisa: null,
+  profit_note: "Product costs are not available for every fulfilled item.",
+  counts_by_status: {
+    HELD: 1,
+    READY_FOR_APPROVAL: 1,
+    CONFIRMED: 1,
+    DISPATCHED: 1,
+    DELIVERED: 2,
+  },
+  best_sellers: [],
+  citations: [],
+  from_utc: null,
+  to_utc: null,
+  unclassified_legacy_orders: 0,
+};
+export const previewConversations: ConversationPage = {
+  next_cursor: null,
+  items: Object.keys(names).map((customer_id, index) => ({
+    id: `conversation-${index}`,
+    customer_id,
+    channel: "simulator",
+    simulated: true,
+    version: 1,
+    ts: timestamp,
+  })),
+};
+export const previewMessages: MessagePage = {
+  next_cursor: null,
+  items: [
+    {
+      id: "message-1",
+      conversation_id: "conversation-0",
+      client_message_id: "client-1",
+      text: "Assalam o alaikum! Chocolate boxes available hain?",
+      ts: timestamp,
+      sequence: 1,
+      run_id: "preview-job",
+      role: "customer",
+      type: "text",
+      version: 1,
+    },
+    {
+      id: "message-2",
+      conversation_id: "conversation-0",
+      client_message_id: "client-2",
+      text: "Mujhe 2 boxes chahiye. Payment receipt bhej di hai.",
+      ts: timestamp,
+      sequence: 2,
+      run_id: "preview-job",
+      role: "customer",
+      type: "text",
+      version: 1,
+    },
+  ],
+};
+export const previewGraph: GraphView = {
+  order_id: "10488",
+  reference_fingerprint: null,
+  nodes: [],
+  edges: [],
+  states: {},
+  explanations: [
+    "Synthetic example: the same transaction reference appears on two orders. Dispatch remains on hold until merchant evidence resolves the conflict.",
+  ],
+  backfill_required: false,
+};
+export const previewAudit: AuditPage = {
+  next_cursor: null,
+  items: [
+    {
+      id: "audit-1",
+      actor_id: "synthetic-investigator",
+      action: "payment.conflict",
+      target_id: "10488",
+      created_at: timestamp,
+    },
+    {
+      id: "audit-2",
+      actor_id: "synthetic-owner",
+      action: "dispatch.approved",
+      target_id: "10485",
+      created_at: timestamp,
+    },
+    {
+      id: "audit-3",
+      actor_id: "synthetic-intake",
+      action: "order.confirmed",
+      target_id: "10486",
+      created_at: timestamp,
+    },
+  ],
+};

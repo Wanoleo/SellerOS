@@ -1,0 +1,11 @@
+{
+  "object_count": 71,
+  "longest_full_object_path": 236,
+  "paths_at_least_260": 0,
+  "former_failing_object": [
+    [
+      227,
+      "rngesturehandler_codegen_autolinked_build/CMakeFiles/react_codegen_rngesturehandler_codegen.dir/3c088193af6456466dcb2a043c771511/RNGestureHandlerDetectorShadowNode.cpp.o"
+    ]
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "transport": "real loopback HTTP/Uvicorn with Auth/Firestore/Storage emulators",
+  "scope": "backend and configured deterministic worker; frontend and real AI/provider calls excluded",
+  "passed": true,
+  "checks": [
+    "health, missing authentication and cross-tenant denial",
+    "owner catalog, staff permissions and idempotent replay",
+    "private receipt intake and screenshot-only payment hold",
+    "merchant matching, worker reconciliation, human approval, simulated dispatch and stock conservation",
+    "live authenticated SSE delivery and client disconnect"
+  ],
+  "claim_created": true,
+  "simulated_shipments": 1
+}

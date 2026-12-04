@@ -1,0 +1,19 @@
+{
+  "date_pkt": "2026-12-02",
+  "source_digest": "02a8248d4a3a05097317548b5323c285a4cf6b74398bfc9c63f71ad89a8d72ac",
+  "review_type": "implementation-agent repeat audit; independent review pending",
+  "finding_groups_fixed": [
+    "RA-001",
+    "RA-002",
+    "RA-003",
+    "RA-004"
+  ],
+  "unit_api_passed": 423,
+  "integration_passed": 67,
+  "reliability_processes": 20,
+  "reliability_cases_per_process": 8,
+  "golden_runs_passed": 2,
+  "evaluation_passed": 60,
+  "dependency_advisory_records": 0,
+  "production_deployed": false
+}

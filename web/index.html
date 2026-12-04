@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7f9" />
+    <meta
+      name="description"
+      content="SellerOS — your conversations, orders and payment evidence, in one calm workspace."
+    />
+    <title>SellerOS · Your daily workspace</title>
+  </head>
+  <body>
+    <style>
+      .initial-loader {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        background: #f8f9fb;
+        color: #20242b;
+        font-family: "Segoe UI", Arial, sans-serif;
+      }
+      .initial-loader img {
+        object-fit: contain;
+      }
+      .initial-loader strong {
+        font-size: 24px;
+        letter-spacing: -1px;
+      }
+      .initial-loader span {
+        font-size: 12px;
+        color: #68717e;
+      }
+      .initial-loader i {
+        display: block;
+        width: 84px;
+        height: 3px;
+        background: #ef6b20;
+        border-radius: 4px;
+        animation: initial-pulse 1s ease-in-out infinite;
+      }
+      html[data-theme="dark"] .initial-loader {
+        background: #111418;
+        color: #edf0f4;
+      }
+      @keyframes initial-pulse {
+        50% {
+          opacity: 0.3;
+          transform: scaleX(0.6);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .initial-loader i {
+          animation: none;
+        }
+      }
+    </style>
+    <div id="root">
+      <div class="initial-loader" role="status">
+        <img src="/selleros-mark.png" alt="" width="66" height="66" /><strong
+          >SellerOS</strong
+        ><span>Preparing your workspace</span><i></i>
+      </div>
+    </div>
+    <noscript>Enable JavaScript to open your SellerOS workspace.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

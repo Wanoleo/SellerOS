@@ -1,0 +1,272 @@
+{
+  "checked_count": 53,
+  "mismatches": [],
+  "scope": "Static route/method signatures; not full runtime body-schema validation.",
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/metrics",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/summary/daily",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/orders",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/orders",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/orders/{id}",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/orders/{id}/cancel",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/orders/{id}/shipment",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/orders/{id}/approve-dispatch",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/orders/{id}/dispatch",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/orders/{id}/deliver",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/orders/{id}/override-payment",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/orders/{id}/claims",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/claims",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/claims/{id}/review",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/orders/{id}/receipts",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/conversations",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/claims/{id}",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/claims/{id}/findings",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/claims/{id}/reinvestigate",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/drafts",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/drafts/{id}/approve",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/graph",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/evidence/{id}",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/evidence",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/conversations",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/conversations/{id}",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/conversations/{id}/messages",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/conversations/{id}/messages",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/jobs/{id}",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/customers",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/customers/{id}",
+      "matches_openapi": true
+    },
+    {
+      "method": "PUT",
+      "path": "/customers/{id}",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/customers/{id}/orders",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/products",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/products/{id}",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/products",
+      "matches_openapi": true
+    },
+    {
+      "method": "PUT",
+      "path": "/products/{id}",
+      "matches_openapi": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/products/{id}",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/inventory/recommendations",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/statements",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/statements/import",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/statements/proposals",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/statements/{id}/confirm",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/audit",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/copilot/ask",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator/scenarios/{id}",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/settings/business",
+      "matches_openapi": true
+    },
+    {
+      "method": "PUT",
+      "path": "/settings/business",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/settings",
+      "matches_openapi": true
+    },
+    {
+      "method": "POST",
+      "path": "/settings",
+      "matches_openapi": true
+    },
+    {
+      "method": "GET",
+      "path": "/privacy/policy",
+      "matches_openapi": true
+    },
+    {
+      "method": "PUT",
+      "path": "/privacy/policy",
+      "matches_openapi": true
+    }
+  ]
+}

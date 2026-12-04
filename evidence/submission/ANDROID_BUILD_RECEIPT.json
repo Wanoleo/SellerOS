@@ -1,0 +1,12 @@
+{
+  "bytes": 53065391,
+  "previous_artifact": "SellerOS-internal-before-nav-fix.apk",
+  "device_acceptance": "pending visual recheck after shared navigation and daily brief fix",
+  "signing_certificate_sha256": "5a9fc9b9f9f1016bc6b6e95f449a4c4760fcbe06aa0887f8a47fc0df689766be",
+  "same_certificate_as_previous_apk": true,
+  "signature_valid": true,
+  "sha256": "f445b5f6797a9c7a094c3d011f3deb50bc633603f7479223c02678c6572f6fba",
+  "artifact": "D:\\SellerOS\\.local\\artifacts\\SellerOS-internal.apk",
+  "build_profile": "production API; emulators disabled",
+  "at_utc": "2026-12-04T17:00:40.6928211Z"
+}

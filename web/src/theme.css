@@ -1,0 +1,298 @@
+/* The application fills the viewport at every breakpoint. Content scrolls naturally. */
+:root {
+  background: #fafafa;
+}
+body {
+  background: #fafafa;
+}
+.crm-shell {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.crm-sidebar {
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow-y: auto;
+}
+.crm-workspace {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.crm-workspace > main {
+  flex: 1;
+}
+.login-theme {
+  position: absolute;
+  inset-block-start: 30px;
+  inset-inline-start: 24px;
+}
+.crm-header-actions > .button-icon {
+  flex-shrink: 0;
+  min-width: 32px;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --primary: #b59ade;
+  --muted: #b1a9be;
+  --border: #35313f;
+  background: #14131b;
+  color: #eeeaf4;
+}
+html[data-theme="dark"] body,
+html[data-theme="dark"] .crm-workspace,
+html[data-theme="dark"] .crm-shell {
+  background: #14131b;
+  color: #eeeaf4;
+}
+html[data-theme="dark"]
+  :is(
+    .crm-sidebar,
+    .crm-topbar,
+    .crm-tasks,
+    .surface,
+    .analytics-panel,
+    .orders-panel,
+    .focus-panel,
+    .dialog-content,
+    .login-side,
+    .chart-details > p,
+    .crm-shell .metrics-strip .metric
+  ) {
+  background: #1e1c27;
+  border-color: #35313f;
+  color: #eeeaf4;
+  box-shadow: none;
+}
+html[data-theme="dark"]
+  :is(
+    .crm-context,
+    .crm-footer,
+    .login-story,
+    .chat-header,
+    .chat-panel,
+    .confirmation-record,
+    .copilot-answer
+  ) {
+  background: #191720;
+  border-color: #35313f;
+  color: #bcb3cb;
+}
+html[data-theme="dark"]
+  :is(
+    h1,
+    h2,
+    h3,
+    .brand,
+    .brand-os,
+    .brand-mark,
+    .metric strong,
+    .revenue-value strong,
+    .header-profile strong,
+    .customer-cell,
+    .amount,
+    .order-id,
+    .item-row strong,
+    .total-row,
+    .conversation-row strong,
+    .settings-list dd,
+    .form-stack label,
+    .login-story h1
+  ) {
+  color: #eeeaf4;
+}
+html[data-theme="dark"]
+  :is(
+    .muted,
+    .metric-label,
+    .metric small,
+    .panel-subtitle,
+    .revenue-value > span,
+    .chart-footnote,
+    .crm-context,
+    .crm-footer,
+    .table-sub,
+    .section-heading .muted,
+    .crm-task-row,
+    .crm-tasks .muted,
+    .crm-pie-legend button,
+    .page-heading .muted,
+    .sidebar-caption,
+    .sidebar-signature,
+    .sidebar-bottom > a,
+    .header-profile > div > span,
+    .simulation-note,
+    .action-panel small,
+    .empty-copy,
+    .login-security,
+    .preview-entry,
+    .dialog-content > p,
+    .message time,
+    .conversation-row small,
+    .composer-note,
+    .audit-row time
+  ) {
+  color: #b1a9be;
+}
+html[data-theme="dark"]
+  :is(
+    .text-link,
+    .back-link,
+    .bottom-note,
+    .header-action,
+    .sidebar-nav a svg,
+    .chart-details > summary,
+    .crm-pie-legend button[aria-pressed="true"]
+  ) {
+  color: #bfa8e0;
+}
+html[data-theme="dark"]
+  :is(
+    .sidebar-nav a,
+    .button-ghost,
+    .filter-tabs button,
+    .chart-range button,
+    .dialog-close
+  ) {
+  color: #c8bfd6;
+}
+html[data-theme="dark"]
+  :is(
+    .sidebar-nav a.active,
+    .sidebar-nav a:hover,
+    .filter-tabs button.selected,
+    .chart-range button[aria-pressed="true"],
+    .conversation-row.active,
+    .conversation-row:hover,
+    .button-ghost:hover:not(:disabled)
+  ) {
+  background: #332a43;
+  color: #dbc7f7;
+}
+html[data-theme="dark"]
+  :is(
+    input,
+    textarea,
+    select,
+    .search-input,
+    .global-search,
+    .global-search input,
+    .chart-controls select,
+    .button-outline,
+    .message,
+    .job-status
+  ) {
+  background: #25212f;
+  color: #e9e1f2;
+  border-color: #454050;
+}
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: #a49aaf;
+}
+html[data-theme="dark"]
+  :is(.button-outline:hover:not(:disabled), tbody tr:hover) {
+  background: #302a3d;
+  border-color: #6f5a89;
+}
+html[data-theme="dark"] :is(.metric-progress, .product-thumb, .avatar) {
+  background: #373044;
+  color: #d0b9eb;
+}
+html[data-theme="dark"]
+  :is(
+    th,
+    td,
+    .sidebar-signature,
+    .sidebar-bottom,
+    .header-profile,
+    .crm-task-row,
+    .trust-caption,
+    .item-row,
+    .total-row,
+    .evidence-row,
+    .relationship,
+    .audit-row,
+    .pagination,
+    .list-toolbar,
+    .chat-header,
+    .conversation-row,
+    .message-intake,
+    .settings-list dt,
+    .settings-list dd,
+    .preview-entry,
+    .dialog-actions
+  ) {
+  border-color: #35313f;
+}
+html[data-theme="dark"] th {
+  background: transparent;
+  color: #bcb3cb;
+}
+html[data-theme="dark"] :is(.info-banner, .trust-caption, .message-intake) {
+  background: #2b2438;
+  color: #d0bce8;
+  border-color: #483a5c;
+}
+html[data-theme="dark"] .info-banner strong {
+  color: #e1d0f4;
+}
+html[data-theme="dark"] :is(.badge-good, .success-banner) {
+  background: #193b32;
+  color: #9de0c1;
+}
+html[data-theme="dark"] :is(.badge-amber, .finding, .offline-banner) {
+  background: #3b3020;
+  color: #efd094;
+}
+html[data-theme="dark"] :is(.badge-danger, .error-panel) {
+  background: #40232d;
+  color: #ffb7c5;
+  border-color: #68404b;
+}
+html[data-theme="dark"]
+  .badge:not(.badge-good):not(.badge-amber):not(.badge-danger) {
+  background: #353044;
+  color: #d9cee7;
+}
+html[data-theme="dark"] .button-danger {
+  background: #6d3041;
+  color: #ffe5ec;
+}
+html[data-theme="dark"] .crm-chart-canvas svg path[stroke] {
+  stroke: #b69add;
+}
+html[data-theme="dark"] .crm-pie svg path {
+  stroke: #1e1c27;
+}
+html[data-theme="dark"] .crm-chart-canvas svg line {
+  stroke: #35313f;
+}
+html[data-theme="dark"] :focus-visible {
+  outline-color: #c8aff0;
+}
+@media (max-width: 720px) {
+  .crm-shell {
+    width: 100%;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+  }
+  .crm-sidebar {
+    height: 100dvh;
+  }
+  .crm-context {
+    flex-wrap: wrap;
+  }
+  .crm-header-actions {
+    gap: 3px;
+  }
+}

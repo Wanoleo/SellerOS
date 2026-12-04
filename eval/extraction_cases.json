@@ -1,0 +1,675 @@
+{
+  "synthetic": true,
+  "version": 1,
+  "limitations": "Simple rendered English receipts and scripted chats; obvious pasted-amount tampering only. No real-world accuracy claim. Voice recordings not included.",
+  "cases": [
+    {
+      "id": "synth-eval-000",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-000.png",
+        "asset_sha256": "e9a30fd9d90c309941b64594d546ec89de3dfb91cdfb2aff13567d4b6ba65208",
+        "tamper_label": "clean_render"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-000",
+        "amount_paisa": 150000,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": []
+      }
+    },
+    {
+      "id": "synth-eval-001",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-001.png",
+        "asset_sha256": "a0a1152728712f52bd92f5b7010df5b2c2387f17f72432654c68fecb85eece5d",
+        "tamper_label": "clean_render"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-001",
+        "amount_paisa": 152500,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": []
+      }
+    },
+    {
+      "id": "synth-eval-002",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-002.png",
+        "asset_sha256": "75c93861a203ee096538179f8644d590d712b6e6684f1c511d28451caddc4d7b",
+        "tamper_label": "clean_render"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-002",
+        "amount_paisa": 155000,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": []
+      }
+    },
+    {
+      "id": "synth-eval-003",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-003.png",
+        "asset_sha256": "a6481c29d5dbba914580ae1d06e90b9cca0992c1b3f5829d83c6e8e99f484622",
+        "tamper_label": "clean_render"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-003",
+        "amount_paisa": 157500,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": []
+      }
+    },
+    {
+      "id": "synth-eval-004",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-004.png",
+        "asset_sha256": "1f93b07401e9d3a579726afbae61a4333a3c9575c269ca35df36e0ca4fee18ca",
+        "tamper_label": "clean_render"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-004",
+        "amount_paisa": 160000,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": []
+      }
+    },
+    {
+      "id": "synth-eval-005",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-005.png",
+        "asset_sha256": "4b6459310bc12521455c50acb89d2e2cb11b2711f0c5174f576c6d7ffc52a911",
+        "tamper_label": "clean_render"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-005",
+        "amount_paisa": 162500,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": []
+      }
+    },
+    {
+      "id": "synth-eval-006",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-006.png",
+        "asset_sha256": "2cbd9c187168de9cd04c595051ee3216df9a62777c31c47e3818255e51ac585e",
+        "tamper_label": "clean_render"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-006",
+        "amount_paisa": 165000,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": []
+      }
+    },
+    {
+      "id": "synth-eval-007",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-007.png",
+        "asset_sha256": "ff555ab598353cafb4a2f4d9ff815def83dab0abe35e14720bdd2f9cdd80a819",
+        "tamper_label": "clean_render"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-007",
+        "amount_paisa": 167500,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": []
+      }
+    },
+    {
+      "id": "synth-eval-008",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-008.png",
+        "asset_sha256": "4bafddc2da478231053a975ca3dcef76da70387c094182945dd29c553a1f0e59",
+        "tamper_label": "clean_render"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-008",
+        "amount_paisa": 170000,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": []
+      }
+    },
+    {
+      "id": "synth-eval-009",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-009.png",
+        "asset_sha256": "b7fca5eb0e421a5d4065c5cdcd78ea6d62b1d390d762d65d484e58746840b0bc",
+        "tamper_label": "clean_render"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-009",
+        "amount_paisa": 172500,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": []
+      }
+    },
+    {
+      "id": "synth-eval-010",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-010.png",
+        "asset_sha256": "5693a38b3e850621b0484618b37133770a29d5f81f4819eda944ab016bb0e30d",
+        "tamper_label": "obvious_pasted_amount"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-010",
+        "amount_paisa": 195000,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": [
+          "visual_inconsistency"
+        ]
+      }
+    },
+    {
+      "id": "synth-eval-011",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-011.png",
+        "asset_sha256": "726402eacfcd42eba0cba2a0cab202699d932f36320c1c9c602759b711018b3c",
+        "tamper_label": "obvious_pasted_amount"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-011",
+        "amount_paisa": 197500,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": [
+          "visual_inconsistency"
+        ]
+      }
+    },
+    {
+      "id": "synth-eval-012",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-012.png",
+        "asset_sha256": "cbda19151173a3677888665991664ed665060a3618d58d6d5485ee9503a45d83",
+        "tamper_label": "obvious_pasted_amount"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-012",
+        "amount_paisa": 200000,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": [
+          "visual_inconsistency"
+        ]
+      }
+    },
+    {
+      "id": "synth-eval-013",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-013.png",
+        "asset_sha256": "196c6a20dc923f78cbda297f869689b4147142fcd615685a5d2f1f57430346d4",
+        "tamper_label": "obvious_pasted_amount"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-013",
+        "amount_paisa": 202500,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": [
+          "visual_inconsistency"
+        ]
+      }
+    },
+    {
+      "id": "synth-eval-014",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-014.png",
+        "asset_sha256": "42064d8a2d8dc0aa7a8165fabec8d5f399fdedd0035dc4250c93339470d68880",
+        "tamper_label": "obvious_pasted_amount"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-014",
+        "amount_paisa": 205000,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": [
+          "visual_inconsistency"
+        ]
+      }
+    },
+    {
+      "id": "synth-eval-015",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-015.png",
+        "asset_sha256": "6c45ff22c33f2a78bea88ac5340118b765502902dd4796de9d4c72a32475df55",
+        "tamper_label": "obvious_pasted_amount"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-015",
+        "amount_paisa": 207500,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": [
+          "visual_inconsistency"
+        ]
+      }
+    },
+    {
+      "id": "synth-eval-016",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-016.png",
+        "asset_sha256": "28a8bcf9e7cabd866b3d8cfe4cd9f105835b330ea0743ac048fc88c5dc154d2c",
+        "tamper_label": "obvious_pasted_amount"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-016",
+        "amount_paisa": 210000,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": [
+          "visual_inconsistency"
+        ]
+      }
+    },
+    {
+      "id": "synth-eval-017",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-017.png",
+        "asset_sha256": "f1186d8abffdf743b7c0dcd0af991f767e765c90d2ed6e481a676ee45c67ed28",
+        "tamper_label": "obvious_pasted_amount"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-017",
+        "amount_paisa": 212500,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": [
+          "visual_inconsistency"
+        ]
+      }
+    },
+    {
+      "id": "synth-eval-018",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-018.png",
+        "asset_sha256": "33596eb01f34163eba7385029b9d463f33cdc77b99684d46e9e7aea276e44ce5",
+        "tamper_label": "obvious_pasted_amount"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-018",
+        "amount_paisa": 215000,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": [
+          "visual_inconsistency"
+        ]
+      }
+    },
+    {
+      "id": "synth-eval-019",
+      "kind": "receipt",
+      "input": {
+        "asset": "receipts/synth-eval-019.png",
+        "asset_sha256": "0fcb32916dc0a57bb44de28026389095131699410e77cc8cff199c57a32de562",
+        "tamper_label": "obvious_pasted_amount"
+      },
+      "expected": {
+        "reference": "SYNTH-EVAL-019",
+        "amount_paisa": 217500,
+        "timestamp": "2026-12-04T04:00:00+00:00",
+        "advisory_signals": [
+          "visual_inconsistency"
+        ]
+      }
+    },
+    {
+      "id": "chat-en-0",
+      "kind": "chat",
+      "input": {
+        "text": "I want 2 Chocolate Boxes, prepaid",
+        "catalog": [
+          {
+            "product_id": "synthetic-box",
+            "name": "Chocolate Box"
+          },
+          {
+            "product_id": "synthetic-tea",
+            "name": "Tea Pack"
+          }
+        ],
+        "previous_items": []
+      },
+      "expected": {
+        "items": [
+          {
+            "product_id": "synthetic-box",
+            "quantity": 2
+          }
+        ],
+        "payment_mode": "PREPAID",
+        "language": "en",
+        "uncertain": false
+      }
+    },
+    {
+      "id": "chat-en-1",
+      "kind": "chat",
+      "input": {
+        "text": "One Tea Pack, cash on delivery",
+        "catalog": [
+          {
+            "product_id": "synthetic-box",
+            "name": "Chocolate Box"
+          },
+          {
+            "product_id": "synthetic-tea",
+            "name": "Tea Pack"
+          }
+        ],
+        "previous_items": []
+      },
+      "expected": {
+        "items": [
+          {
+            "product_id": "synthetic-tea",
+            "quantity": 1
+          }
+        ],
+        "payment_mode": "COD",
+        "language": "en",
+        "uncertain": false
+      }
+    },
+    {
+      "id": "chat-en-2",
+      "kind": "chat",
+      "input": {
+        "text": "3 Chocolate Boxes, cash on delivery",
+        "catalog": [
+          {
+            "product_id": "synthetic-box",
+            "name": "Chocolate Box"
+          },
+          {
+            "product_id": "synthetic-tea",
+            "name": "Tea Pack"
+          }
+        ],
+        "previous_items": []
+      },
+      "expected": {
+        "items": [
+          {
+            "product_id": "synthetic-box",
+            "quantity": 3
+          }
+        ],
+        "payment_mode": "COD",
+        "language": "en",
+        "uncertain": false
+      }
+    },
+    {
+      "id": "chat-en-3",
+      "kind": "chat",
+      "input": {
+        "text": "2 Tea Packs, prepaid",
+        "catalog": [
+          {
+            "product_id": "synthetic-box",
+            "name": "Chocolate Box"
+          },
+          {
+            "product_id": "synthetic-tea",
+            "name": "Tea Pack"
+          }
+        ],
+        "previous_items": []
+      },
+      "expected": {
+        "items": [
+          {
+            "product_id": "synthetic-tea",
+            "quantity": 2
+          }
+        ],
+        "payment_mode": "PREPAID",
+        "language": "en",
+        "uncertain": false
+      }
+    },
+    {
+      "id": "chat-roman_ur-0",
+      "kind": "chat",
+      "input": {
+        "text": "Mujhe 2 Chocolate Box chahiye, prepaid",
+        "catalog": [
+          {
+            "product_id": "synthetic-box",
+            "name": "Chocolate Box"
+          },
+          {
+            "product_id": "synthetic-tea",
+            "name": "Tea Pack"
+          }
+        ],
+        "previous_items": []
+      },
+      "expected": {
+        "items": [
+          {
+            "product_id": "synthetic-box",
+            "quantity": 2
+          }
+        ],
+        "payment_mode": "PREPAID",
+        "language": "roman_ur",
+        "uncertain": false
+      }
+    },
+    {
+      "id": "chat-roman_ur-1",
+      "kind": "chat",
+      "input": {
+        "text": "Ek Tea Pack chahiye, cash on delivery",
+        "catalog": [
+          {
+            "product_id": "synthetic-box",
+            "name": "Chocolate Box"
+          },
+          {
+            "product_id": "synthetic-tea",
+            "name": "Tea Pack"
+          }
+        ],
+        "previous_items": []
+      },
+      "expected": {
+        "items": [
+          {
+            "product_id": "synthetic-tea",
+            "quantity": 1
+          }
+        ],
+        "payment_mode": "COD",
+        "language": "roman_ur",
+        "uncertain": false
+      }
+    },
+    {
+      "id": "chat-roman_ur-2",
+      "kind": "chat",
+      "input": {
+        "text": "3 Chocolate Box chahiye, cash on delivery",
+        "catalog": [
+          {
+            "product_id": "synthetic-box",
+            "name": "Chocolate Box"
+          },
+          {
+            "product_id": "synthetic-tea",
+            "name": "Tea Pack"
+          }
+        ],
+        "previous_items": []
+      },
+      "expected": {
+        "items": [
+          {
+            "product_id": "synthetic-box",
+            "quantity": 3
+          }
+        ],
+        "payment_mode": "COD",
+        "language": "roman_ur",
+        "uncertain": false
+      }
+    },
+    {
+      "id": "chat-roman_ur-3",
+      "kind": "chat",
+      "input": {
+        "text": "2 Tea Pack chahiye, prepaid",
+        "catalog": [
+          {
+            "product_id": "synthetic-box",
+            "name": "Chocolate Box"
+          },
+          {
+            "product_id": "synthetic-tea",
+            "name": "Tea Pack"
+          }
+        ],
+        "previous_items": []
+      },
+      "expected": {
+        "items": [
+          {
+            "product_id": "synthetic-tea",
+            "quantity": 2
+          }
+        ],
+        "payment_mode": "PREPAID",
+        "language": "roman_ur",
+        "uncertain": false
+      }
+    },
+    {
+      "id": "chat-ur-0",
+      "kind": "chat",
+      "input": {
+        "text": "مجھے 2 چاکلیٹ باکس چاہییں، پیشگی ادائیگی",
+        "catalog": [
+          {
+            "product_id": "synthetic-box",
+            "name": "Chocolate Box"
+          },
+          {
+            "product_id": "synthetic-tea",
+            "name": "Tea Pack"
+          }
+        ],
+        "previous_items": []
+      },
+      "expected": {
+        "items": [
+          {
+            "product_id": "synthetic-box",
+            "quantity": 2
+          }
+        ],
+        "payment_mode": "PREPAID",
+        "language": "ur",
+        "uncertain": false
+      }
+    },
+    {
+      "id": "chat-ur-1",
+      "kind": "chat",
+      "input": {
+        "text": "ایک چائے کا پیک چاہیے، کیش آن ڈیلیوری",
+        "catalog": [
+          {
+            "product_id": "synthetic-box",
+            "name": "Chocolate Box"
+          },
+          {
+            "product_id": "synthetic-tea",
+            "name": "Tea Pack"
+          }
+        ],
+        "previous_items": []
+      },
+      "expected": {
+        "items": [
+          {
+            "product_id": "synthetic-tea",
+            "quantity": 1
+          }
+        ],
+        "payment_mode": "COD",
+        "language": "ur",
+        "uncertain": false
+      }
+    },
+    {
+      "id": "chat-ur-2",
+      "kind": "chat",
+      "input": {
+        "text": "3 چاکلیٹ باکس چاہییں، کیش آن ڈیلیوری",
+        "catalog": [
+          {
+            "product_id": "synthetic-box",
+            "name": "Chocolate Box"
+          },
+          {
+            "product_id": "synthetic-tea",
+            "name": "Tea Pack"
+          }
+        ],
+        "previous_items": []
+      },
+      "expected": {
+        "items": [
+          {
+            "product_id": "synthetic-box",
+            "quantity": 3
+          }
+        ],
+        "payment_mode": "COD",
+        "language": "ur",
+        "uncertain": false
+      }
+    },
+    {
+      "id": "chat-ur-3",
+      "kind": "chat",
+      "input": {
+        "text": "2 چائے کے پیک چاہییں، پیشگی ادائیگی",
+        "catalog": [
+          {
+            "product_id": "synthetic-box",
+            "name": "Chocolate Box"
+          },
+          {
+            "product_id": "synthetic-tea",
+            "name": "Tea Pack"
+          }
+        ],
+        "previous_items": []
+      },
+      "expected": {
+        "items": [
+          {
+            "product_id": "synthetic-tea",
+            "quantity": 2
+          }
+        ],
+        "payment_mode": "PREPAID",
+        "language": "ur",
+        "uncertain": false
+      }
+    }
+  ]
+}

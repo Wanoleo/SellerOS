@@ -1,0 +1,20 @@
+# Upload only the backend and its container build configuration.
+**
+!api/
+!api/**
+!cloudbuild.yaml
+
+# Keep local settings, credentials, caches and test data off the build service.
+**/.*
+**/__pycache__/**
+**/*.pyc
+**/*.pyo
+**/*.egg-info/**
+**/*.log
+**/*.pem
+**/*.key
+**/*service-account*.json
+api/tests/**
+api/integration/**
+api/*.md
+!.dockerignore

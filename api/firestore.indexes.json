@@ -1,0 +1,44 @@
+{
+  "indexes": [
+    {"collectionGroup": "audit_log", "queryScope": "COLLECTION", "fields": [
+      {"fieldPath": "action", "order": "ASCENDING"}, {"fieldPath": "actor_id", "order": "ASCENDING"}
+    ]},
+    {"collectionGroup": "audit_log", "queryScope": "COLLECTION", "fields": [
+      {"fieldPath": "action", "order": "ASCENDING"}, {"fieldPath": "target_id", "order": "ASCENDING"}
+    ]},
+    {"collectionGroup": "audit_log", "queryScope": "COLLECTION", "fields": [
+      {"fieldPath": "actor_id", "order": "ASCENDING"}, {"fieldPath": "target_id", "order": "ASCENDING"}
+    ]},
+    {"collectionGroup": "audit_log", "queryScope": "COLLECTION", "fields": [
+      {"fieldPath": "action", "order": "ASCENDING"}, {"fieldPath": "actor_id", "order": "ASCENDING"}, {"fieldPath": "target_id", "order": "ASCENDING"}
+    ]},
+    {"collectionGroup": "idempotency", "queryScope": "COLLECTION", "fields": [
+      {"fieldPath": "result.kind", "order": "ASCENDING"},
+      {"fieldPath": "result.value.id", "order": "ASCENDING"}
+    ]},
+    {"collectionGroup": "orders", "queryScope": "COLLECTION", "fields": [
+      {"fieldPath": "status", "order": "ASCENDING"},
+      {"fieldPath": "payment_mode", "order": "ASCENDING"},
+      {"fieldPath": "payment_status", "order": "ASCENDING"},
+      {"fieldPath": "evidence_version", "order": "ASCENDING"},
+      {"fieldPath": "reservation_expires_at", "order": "ASCENDING"}
+    ]},
+    {"collectionGroup": "outbox", "queryScope": "COLLECTION", "fields": [
+      {"fieldPath": "status", "order": "ASCENDING"},
+      {"fieldPath": "next_attempt", "order": "ASCENDING"}
+    ]},
+    {"collectionGroup": "outbox", "queryScope": "COLLECTION", "fields": [
+      {"fieldPath": "status", "order": "ASCENDING"},
+      {"fieldPath": "lease_until", "order": "ASCENDING"}
+    ]},
+    {"collectionGroup": "approvals", "queryScope": "COLLECTION", "fields": [
+      {"fieldPath": "order_id", "order": "ASCENDING"},
+      {"fieldPath": "order_version", "order": "ASCENDING"}
+    ]},
+    {"collectionGroup": "orders", "queryScope": "COLLECTION", "fields": [
+      {"fieldPath": "status", "order": "ASCENDING"},
+      {"fieldPath": "updated_at", "order": "ASCENDING"}
+    ]}
+  ],
+  "fieldOverrides": []
+}

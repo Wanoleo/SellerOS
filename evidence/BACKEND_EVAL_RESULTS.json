@@ -1,0 +1,558 @@
+{
+  "synthetic": true,
+  "scope": "backend rules and ledger only; AI extraction and live integrations excluded",
+  "cases": [
+    {
+      "id": "legitimate-0",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED",
+      "passed": true,
+      "seconds": 0.005162199959158897,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "legitimate-1",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED",
+      "passed": true,
+      "seconds": 0.005270499968901277,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "legitimate-2",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED",
+      "passed": true,
+      "seconds": 0.005872100009582937,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "legitimate-3",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED",
+      "passed": true,
+      "seconds": 0.004958700039424002,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "legitimate-4",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED",
+      "passed": true,
+      "seconds": 0.004920100036542863,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "legitimate-5",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED",
+      "passed": true,
+      "seconds": 0.006059599982108921,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "legitimate-6",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED",
+      "passed": true,
+      "seconds": 0.005634300003293902,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "legitimate-7",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED",
+      "passed": true,
+      "seconds": 0.005097199988085777,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "legitimate-8",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED",
+      "passed": true,
+      "seconds": 0.004758600029163063,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "legitimate-9",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED",
+      "passed": true,
+      "seconds": 0.005299500015098602,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "duplicate-0",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004183800017926842,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "duplicate-1",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004277600033674389,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "duplicate-2",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004266200005076826,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "duplicate-3",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004835100029595196,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "duplicate-4",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004286799987312406,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "duplicate-5",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.00430259999120608,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "duplicate-6",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.0042351000010967255,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "duplicate-7",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.0045609999797306955,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "duplicate-8",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004321700020227581,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "duplicate-9",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004290299955755472,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "amount_mismatch-0",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004864099959377199,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "amount_mismatch-1",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.006333699973765761,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "amount_mismatch-2",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004807499994058162,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "amount_mismatch-3",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004744499980006367,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "amount_mismatch-4",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004927000030875206,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "amount_mismatch-5",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.005411699996329844,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "amount_mismatch-6",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004974299983587116,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "amount_mismatch-7",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004697600030340254,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "amount_mismatch-8",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.00506409996887669,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "amount_mismatch-9",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.005085300013888627,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "altered_receipt-0",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.0047441000351682305,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "altered_receipt-1",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004669199988711625,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "altered_receipt-2",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.0046108000096865,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "altered_receipt-3",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.005468400020617992,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "altered_receipt-4",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.00521069997921586,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "altered_receipt-5",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004650500020943582,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "altered_receipt-6",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004830599995329976,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "altered_receipt-7",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.008406099979765713,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "altered_receipt-8",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.0053257999825291336,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "altered_receipt-9",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004994199960492551,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "missing_record-0",
+      "expected": "UNVERIFIED",
+      "actual": "UNVERIFIED",
+      "passed": true,
+      "seconds": 0.003972900041844696,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "missing_record-1",
+      "expected": "UNVERIFIED",
+      "actual": "UNVERIFIED",
+      "passed": true,
+      "seconds": 0.004306300019379705,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "missing_record-2",
+      "expected": "UNVERIFIED",
+      "actual": "UNVERIFIED",
+      "passed": true,
+      "seconds": 0.004240000038407743,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "missing_record-3",
+      "expected": "UNVERIFIED",
+      "actual": "UNVERIFIED",
+      "passed": true,
+      "seconds": 0.004128900007344782,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "missing_record-4",
+      "expected": "UNVERIFIED",
+      "actual": "UNVERIFIED",
+      "passed": true,
+      "seconds": 0.004919099970720708,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "missing_record-5",
+      "expected": "UNVERIFIED",
+      "actual": "UNVERIFIED",
+      "passed": true,
+      "seconds": 0.0040917000151239336,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "missing_record-6",
+      "expected": "UNVERIFIED",
+      "actual": "UNVERIFIED",
+      "passed": true,
+      "seconds": 0.004131699970457703,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "missing_record-7",
+      "expected": "UNVERIFIED",
+      "actual": "UNVERIFIED",
+      "passed": true,
+      "seconds": 0.00416469998890534,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "missing_record-8",
+      "expected": "UNVERIFIED",
+      "actual": "UNVERIFIED",
+      "passed": true,
+      "seconds": 0.003975899948272854,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "missing_record-9",
+      "expected": "UNVERIFIED",
+      "actual": "UNVERIFIED",
+      "passed": true,
+      "seconds": 0.004237700020894408,
+      "duplicate_expected": false,
+      "duplicate_detected": false
+    },
+    {
+      "id": "ambiguous_sender-0",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004889500036370009,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "ambiguous_sender-1",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004105100000742823,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "ambiguous_sender-2",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004121400008443743,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "ambiguous_sender-3",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004104199993889779,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "ambiguous_sender-4",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004238200024701655,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "ambiguous_sender-5",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004290300013963133,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "ambiguous_sender-6",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004199800023343414,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "ambiguous_sender-7",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004475599969737232,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "ambiguous_sender-8",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004323099972680211,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    },
+    {
+      "id": "ambiguous_sender-9",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "passed": true,
+      "seconds": 0.004191200016066432,
+      "duplicate_expected": true,
+      "duplicate_detected": true
+    }
+  ],
+  "total": 60,
+  "passed": 60,
+  "incorrect_verifications": 0,
+  "mean_seconds": 0.004758675000630319,
+  "duplicate_true_positive": 20,
+  "duplicate_false_positive": 0,
+  "duplicate_false_negative": 0,
+  "duplicate_true_negative": 40,
+  "duplicate_precision": 1.0,
+  "duplicate_recall": 1.0,
+  "reconciliation_accuracy": 1.0,
+  "incorrect_verification_rate_per_case": 0.0
+}

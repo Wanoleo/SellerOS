@@ -1,0 +1,85 @@
+name: Full project acceptance
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  clients:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: "24"
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.14"
+      - name: Install locked dependencies
+        run: |
+          npm ci --prefix web
+          npm ci --prefix mobile
+      - name: Web contract, unit, types, lint and production build
+        run: npm run verify --prefix web
+      - name: Native types, lint and unit tests
+        run: npm run verify --prefix mobile
+      - name: Current dependency audits
+        run: |
+          npm audit --prefix web --audit-level=moderate
+          npm audit --prefix mobile --audit-level=moderate
+      - name: Install browser runtime
+        working-directory: web
+        run: npx --no-install playwright install --with-deps chromium
+      - name: Browser and WCAG acceptance (missing axe fails)
+        working-directory: web
+        run: npm run test:e2e
+      - name: Web SBOM
+        working-directory: web
+        run: npm sbom --sbom-format cyclonedx > ../evidence/web-sbom.json
+      - name: Native SBOM
+        working-directory: mobile
+        run: npm sbom --sbom-format cyclonedx > ../evidence/mobile-sbom.json
+      - name: Preserve sanitized client SBOMs and web build
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: client-candidate-${{ github.sha }}
+          retention-days: 3
+          if-no-files-found: error
+          path: |
+            evidence/web-sbom.json
+            evidence/mobile-sbom.json
+            web/dist/
+  container:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build local image (no registry push)
+        run: |
+          docker build -f api/Dockerfile -t selleros-candidate:${{ github.sha }} .
+          docker image inspect selleros-candidate:${{ github.sha }} --format '{{.Id}}' > evidence/candidate-image-digest.txt
+      - name: Container vulnerability gate
+        run: >-
+          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock
+          aquasec/trivy:0.58.2 image --exit-code 1 --severity HIGH,CRITICAL
+          --format json --output /dev/stdout selleros-candidate:${{ github.sha }}
+      - name: Container SBOM
+        run: >-
+          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock
+          aquasec/trivy:0.58.2 image --format cyclonedx
+          selleros-candidate:${{ github.sha }} > evidence/container-sbom.json
+      - name: Preserve container identity and SBOM
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: container-review-${{ github.sha }}
+          retention-days: 3
+          if-no-files-found: error
+          path: |
+            evidence/container-sbom.json
+            evidence/candidate-image-digest.txt

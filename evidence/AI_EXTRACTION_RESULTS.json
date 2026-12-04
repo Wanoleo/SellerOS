@@ -1,0 +1,239 @@
+{
+  "synthetic": true,
+  "scope": "extraction outputs only; no payment approval or real-world fraud claim",
+  "suite_sha256": "9396a20ca5ac4fa1b66a56883c28b18a6ffb24570f28fbf33e6ba5a41056bf7e",
+  "prediction_mode": "live",
+  "provenance": "operator-declared; model execution is not authenticated by this offline scorer",
+  "model": "REPLACE_WITH_ACTUAL_MODEL",
+  "run_id": "REPLACE_WITH_ACTUAL_RUN",
+  "complete": false,
+  "measured_model_accuracy": false,
+  "total_cases": 32,
+  "evaluated_cases": 0,
+  "exact_cases": 0,
+  "missing": [
+    "chat-en-0",
+    "chat-en-1",
+    "chat-en-2",
+    "chat-en-3",
+    "chat-roman_ur-0",
+    "chat-roman_ur-1",
+    "chat-roman_ur-2",
+    "chat-roman_ur-3",
+    "chat-ur-0",
+    "chat-ur-1",
+    "chat-ur-2",
+    "chat-ur-3",
+    "synth-eval-000",
+    "synth-eval-001",
+    "synth-eval-002",
+    "synth-eval-003",
+    "synth-eval-004",
+    "synth-eval-005",
+    "synth-eval-006",
+    "synth-eval-007",
+    "synth-eval-008",
+    "synth-eval-009",
+    "synth-eval-010",
+    "synth-eval-011",
+    "synth-eval-012",
+    "synth-eval-013",
+    "synth-eval-014",
+    "synth-eval-015",
+    "synth-eval-016",
+    "synth-eval-017",
+    "synth-eval-018",
+    "synth-eval-019"
+  ],
+  "by_kind": {
+    "receipt": {
+      "total": 20,
+      "evaluated": 0,
+      "exact": 0,
+      "fields": {},
+      "exact_accuracy": null
+    },
+    "chat": {
+      "total": 12,
+      "evaluated": 0,
+      "exact": 0,
+      "fields": {},
+      "exact_accuracy": null
+    }
+  },
+  "cases": [
+    {
+      "id": "synth-eval-000",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-001",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-002",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-003",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-004",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-005",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-006",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-007",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-008",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-009",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-010",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-011",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-012",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-013",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-014",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-015",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-016",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-017",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-018",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "synth-eval-019",
+      "kind": "receipt",
+      "status": "missing"
+    },
+    {
+      "id": "chat-en-0",
+      "kind": "chat",
+      "status": "missing"
+    },
+    {
+      "id": "chat-en-1",
+      "kind": "chat",
+      "status": "missing"
+    },
+    {
+      "id": "chat-en-2",
+      "kind": "chat",
+      "status": "missing"
+    },
+    {
+      "id": "chat-en-3",
+      "kind": "chat",
+      "status": "missing"
+    },
+    {
+      "id": "chat-roman_ur-0",
+      "kind": "chat",
+      "status": "missing"
+    },
+    {
+      "id": "chat-roman_ur-1",
+      "kind": "chat",
+      "status": "missing"
+    },
+    {
+      "id": "chat-roman_ur-2",
+      "kind": "chat",
+      "status": "missing"
+    },
+    {
+      "id": "chat-roman_ur-3",
+      "kind": "chat",
+      "status": "missing"
+    },
+    {
+      "id": "chat-ur-0",
+      "kind": "chat",
+      "status": "missing"
+    },
+    {
+      "id": "chat-ur-1",
+      "kind": "chat",
+      "status": "missing"
+    },
+    {
+      "id": "chat-ur-2",
+      "kind": "chat",
+      "status": "missing"
+    },
+    {
+      "id": "chat-ur-3",
+      "kind": "chat",
+      "status": "missing"
+    }
+  ],
+  "tamper": {
+    "true_positive": 0,
+    "false_positive": 0,
+    "false_negative": 0,
+    "true_negative": 0,
+    "precision": null,
+    "recall": null
+  },
+  "voice": {
+    "word_errors": 0,
+    "reference_words": 0,
+    "word_error_rate": null
+  }
+}

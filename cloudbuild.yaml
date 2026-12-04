@@ -1,0 +1,10 @@
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - --file=api/Dockerfile
+      - --tag=asia-south1-docker.pkg.dev/$PROJECT_ID/selleros/api:$BUILD_ID
+      - .
+images:
+  - asia-south1-docker.pkg.dev/$PROJECT_ID/selleros/api:$BUILD_ID
+timeout: 1200s

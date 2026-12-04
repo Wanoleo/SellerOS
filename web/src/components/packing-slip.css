@@ -1,0 +1,26 @@
+.packing-slip {
+  padding: 20px;
+  border: 1px solid var(--border);
+  margin-block: 16px;
+}
+.packing-slip p {
+  white-space: pre-wrap;
+}
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  .packing-slip,
+  .packing-slip * {
+    visibility: visible !important;
+    color: #000 !important;
+    background: #fff !important;
+  }
+  .packing-slip {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    margin: 0;
+    border: 0;
+  }
+}

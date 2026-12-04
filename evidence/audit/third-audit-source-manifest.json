@@ -1,0 +1,680 @@
+{
+  "base_commit": "88d96f34ba77eb8b676344049fe79f198e3f0ae3",
+  "subject": "uncommitted backend third-audit workspace",
+  "source_digest": "ce22ceccce5360295219072a25242f0d2e0fb7f7e84df5e3ff15ed6c128f6002",
+  "digest_algorithm": "sha256 of UTF-8 compact sorted-key JSON files array, entries sorted by path",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "8fb9afd02dfbc08e73d4a640027dbd98d70feb61ffd556b66b650f5af062d0bf"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "sha256": "65afd85acd0a2b61b80bebf34bf425df71cbaa80ca07d366ec0f6adf815f8a2f"
+    },
+    {
+      "path": ".github/workflows/backend.yml",
+      "sha256": "6ba4b957df4400316c032ea23db68312786bb442e1d072ce1229c0b23014c72f"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "07cab9854d98cb1b5eac6496831ce8e1ca51bb97db546d04c7731a09e3b83d79"
+    },
+    {
+      "path": ".gitleaks.toml",
+      "sha256": "74ce938cd4ecad0bab3a297a71d08406133a6ef972bdaf3e2b1b8eae4e321625"
+    },
+    {
+      "path": "api/.env.example",
+      "sha256": "d4be64f97e500b8c31df7babbefb2cf5553d392080436fb679fbbe62307f4bcd"
+    },
+    {
+      "path": "api/__init__.py",
+      "sha256": "12c460ae08bc5bf044f1efa61e89d5e81aa46d867008235fa13bd6fee81ee7fa"
+    },
+    {
+      "path": "api/activity_http.py",
+      "sha256": "583222b1a029c2aabffb696d108bf4e46472ed362351e21cc8b511c3c533e7d1"
+    },
+    {
+      "path": "api/ai_contracts.py",
+      "sha256": "dc12ae508b6bc23d33c7250e5f5a590e5f7fadd4fea439ef29aaf8f679463785"
+    },
+    {
+      "path": "api/app.py",
+      "sha256": "8cbf212165a1d6c489d60427dd7776abe8e33f903a623db8b9fae15c07d639e4"
+    },
+    {
+      "path": "api/BACKEND_HANDOFF.md",
+      "sha256": "9b7b1db6728989b0647fec31b9504541a7a13eea4052155d902f1481fb7a2a80"
+    },
+    {
+      "path": "api/backend_http.py",
+      "sha256": "5a1b5b16f83817d7832ce4f4b13c0c9560cb2a41de2f291afdbfd0f54b5ecae0"
+    },
+    {
+      "path": "api/bootstrap.py",
+      "sha256": "ff71e63215afb34eaa7f2e51beda72ec34144a68c3b8f88ce5519c6a43da2803"
+    },
+    {
+      "path": "api/CATALOG_MANAGEMENT.md",
+      "sha256": "11757b57d4d88db8bc4550c11fa717e9583a00d01a2d781448d5f45de22d9583"
+    },
+    {
+      "path": "api/CONVERSATION_READS.md",
+      "sha256": "cdcf50ce0a5f6ef2585eeec1250c0f8c902e7becc7d48369abb6cfc10897eed2"
+    },
+    {
+      "path": "api/demo.py",
+      "sha256": "e5e7d3f9974a691e1872423a8bbe066001e4dd4ef88de5481b6869dee6b715b1"
+    },
+    {
+      "path": "api/Dockerfile",
+      "sha256": "6fa4e7dbf1b4bee5f40ed03d5963b4c342501d2e9767e7d4b4248d3b770906f8"
+    },
+    {
+      "path": "api/domain/__init__.py",
+      "sha256": "33272ba55f0ae375228e3a1a28ca061c97f0738a44d3c878f8c191c19fc5d836"
+    },
+    {
+      "path": "api/domain/audit.py",
+      "sha256": "7579a7289672f41d3846ca7ae839c795eafd1550e6a2349616bfc54baa28869c"
+    },
+    {
+      "path": "api/domain/backend.py",
+      "sha256": "a5610bc58e263a7dff87607c50398e306428f4dcd2d2c3b8b36a3e26092c12c6"
+    },
+    {
+      "path": "api/domain/customers.py",
+      "sha256": "d3c37c637bae2b0d98ebc30aaa65f8a7a3848cd3118b0bd718e44b2e6d986052"
+    },
+    {
+      "path": "api/domain/evidence.py",
+      "sha256": "45434f82afe6d6cbbfdbc94cef6bd61701bbc1af252bca7df713b299eeaea132"
+    },
+    {
+      "path": "api/domain/graph.py",
+      "sha256": "897c3826a95ef6828b706ef1516b075a406a6ce66cb5a313841bf369aa720780"
+    },
+    {
+      "path": "api/domain/jobs.py",
+      "sha256": "83e1dea90743ae569c4e660e58a69722cf8b04d18d361fedbfa9c1ad6c8f16f4"
+    },
+    {
+      "path": "api/domain/limits.py",
+      "sha256": "9f7ffd63a3cdbc8e0893be51ca4f73beefd3233787c1be1c9992843c5ab7669a"
+    },
+    {
+      "path": "api/domain/messages.py",
+      "sha256": "190d6d61f46c6a6f226cbd18e6334b959240816ebfdcc2dcfd4cc30235bb7d92"
+    },
+    {
+      "path": "api/domain/models.py",
+      "sha256": "d933de727d81797649681364246ada60a6ae00c2b61ee0fa9bc87c5f9ccf3098"
+    },
+    {
+      "path": "api/domain/payments.py",
+      "sha256": "309c3cf8e962676d198fe3a085d8e92a1ec680f6b2beae5197e841da9c50b92f"
+    },
+    {
+      "path": "api/domain/privacy.py",
+      "sha256": "8102cc6a92e3fadf7f1b74adf17ddff0bd6401919df2219deb3eac412492120a"
+    },
+    {
+      "path": "api/domain/reservations.py",
+      "sha256": "5a58a68de239469eea6d443090173464d9f9b360ae5a42f712dbbce5b5550f05"
+    },
+    {
+      "path": "api/domain/state.py",
+      "sha256": "74ff0f41d467e732e8d0d6b2d080b274f98076d1d05b281a4cfc56b30b89bf87"
+    },
+    {
+      "path": "api/domain/voice.py",
+      "sha256": "eb6b9771baa52189ce3a47ff84096f95e6c784c62692a03c1467dc6b23f3c93c"
+    },
+    {
+      "path": "api/evaluation.py",
+      "sha256": "06e010543a3e14c605adc7f575d4fbc41021ca097a7f5021dccda761c52a2032"
+    },
+    {
+      "path": "api/EVIDENCE_GRAPH.md",
+      "sha256": "889d8bcfa647699d0c440793c7506d4b7f5a385ee4389521102f384bae71a47e"
+    },
+    {
+      "path": "api/EVIDENCE_INGESTION.md",
+      "sha256": "e170b4e2be8381098038220d8cc15936af1aae0e202e0f2acf2bc7bf14354d5a"
+    },
+    {
+      "path": "api/firebase.json",
+      "sha256": "54fb6a982268bd36483895930555eb083175cefcdf5cee7a0fcb0b923f744371"
+    },
+    {
+      "path": "api/firestore.indexes.json",
+      "sha256": "d7735215394d24bfca6f9d375be4eb081a45905b8177ed0054b81d8684887e57"
+    },
+    {
+      "path": "api/firestore.rules",
+      "sha256": "7bff2de50c73415a3b12a6783f42ff621b1b04803ffc4e2634e6ba68e5d655f9"
+    },
+    {
+      "path": "api/http.py",
+      "sha256": "bb619df79cf92f653083321eacb5ca1900c6d4c33270f6e0b6ce566750798a20"
+    },
+    {
+      "path": "api/integration/test_backend_auth_completion.py",
+      "sha256": "fcc5e25d1486ef8b6f52e9c35d20da9303f85629456ab797d570672f3ae30e5f"
+    },
+    {
+      "path": "api/integration/test_backend_completion_integration.py",
+      "sha256": "deb62d0148b57a73b6728879b99ae8ef0f6ab8050cb103541a18b56c151db936"
+    },
+    {
+      "path": "api/integration/test_catalog_management_integration.py",
+      "sha256": "e91ceff3ae7f493156fc4a0a440d8364df59fb0db9e1985d7945f9f22362beab"
+    },
+    {
+      "path": "api/integration/test_conversation_reads_integration.py",
+      "sha256": "b75c2d3b69b5e67e0cdbfe7d5158a0f90f583123173e6e3e1354ffa387aa2cfe"
+    },
+    {
+      "path": "api/integration/test_evidence_storage_integration.py",
+      "sha256": "1c57b336111f3a878844519256442b59b625dfcd4c2f44a8e7c772ee60ddf1ae"
+    },
+    {
+      "path": "api/integration/test_firebase_auth_integration.py",
+      "sha256": "576657734a3323ed41ffee21a581f707bff2c55ffea4a36f96dea7ceaed5d12c"
+    },
+    {
+      "path": "api/integration/test_firestore.py",
+      "sha256": "92ee170db78dfa26da37d9dfafc2d19e6da8307a1d331b12519145d5db7d4e60"
+    },
+    {
+      "path": "api/integration/test_graph_integration.py",
+      "sha256": "99e61fb5ace6e7ee868910fe783d621eb7387d15c98c99fc2111617d9d6058e8"
+    },
+    {
+      "path": "api/integration/test_job_outbox_integration.py",
+      "sha256": "be47cea74882eb5860f83dc0dfdc072c06a230de6a2ff7586a46a1c8fa0cf63a"
+    },
+    {
+      "path": "api/integration/test_media_retirement_integration.py",
+      "sha256": "0d82486205cd87362ebd8068ba09df8a5c1c433e4e189d64ac8a3070edc0a8a0"
+    },
+    {
+      "path": "api/integration/test_message_ingestion_integration.py",
+      "sha256": "7aac05a6f11c77de1bbce7aa6899c54068480d98ee93b779c8832c2443c97c2c"
+    },
+    {
+      "path": "api/integration/test_payment_ledger_integration.py",
+      "sha256": "a216047b0ffe6eb6b8dd766c097e8b68e76d65e9ca6f62555500fbc78cdd1b25"
+    },
+    {
+      "path": "api/integration/test_payment_override_integration.py",
+      "sha256": "262a7abebaace4f034cef25c77115d874a0b7317c2a709f09e4628a6631267fc"
+    },
+    {
+      "path": "api/integration/test_rate_limits_integration.py",
+      "sha256": "cd2098831cb5f0ca1b4336fac2268f7cc292250139b78f0b24aa1b730e3c2470"
+    },
+    {
+      "path": "api/integration/test_remediation_integration.py",
+      "sha256": "75ac527e59d8245c89f14783b94bb4bfb2c24de571504f921b779516c31a6c32"
+    },
+    {
+      "path": "api/integration/test_repeat_privacy_audit.py",
+      "sha256": "33a744fef21fed3dc61a8c8effb969446d30eac67269c1495e8a8ca45f0f3c95"
+    },
+    {
+      "path": "api/integration/test_reservation_expiry_integration.py",
+      "sha256": "fa33367921283b3bcd34d947fbf62cc4e9c27b309a2f8ca7d5c490ca3fcf74d1"
+    },
+    {
+      "path": "api/interfaces.py",
+      "sha256": "b64f680f77343a369636672a66602da7fcf8459255ffe63a9bb4d59310dfd353"
+    },
+    {
+      "path": "api/JOBS_INTEGRATION.md",
+      "sha256": "443ca914f9eb100df75af78ddacaabc5f0ed9a361ec5a7982a6c9c818b3cab68"
+    },
+    {
+      "path": "api/local_seed.py",
+      "sha256": "9f4d3412bfb9f21195b521cd4aca511517e11ee31f1b153dd1439ee60b9fbf73"
+    },
+    {
+      "path": "api/LOCAL_SETUP.md",
+      "sha256": "2b746f96fa335c2df60ad3bfdc3b61af9aa44369c1cde3fc50dab5ddff165d4f"
+    },
+    {
+      "path": "api/MESSAGE_INTEGRATION.md",
+      "sha256": "16406c66172cc958a693ec6e6d0ab0a0fba5586f15fef03b1a122ff661db0d47"
+    },
+    {
+      "path": "api/openapi.json",
+      "sha256": "e606803c069a1fba93b83b245f85d18d1414327393a99a2b93f13284680ee3ff"
+    },
+    {
+      "path": "api/PAYMENT_INTEGRATION.md",
+      "sha256": "b1f22e001163980c26d3f4882b93bb18f819b63b67910db2c5b18b862be5d1f1"
+    },
+    {
+      "path": "api/PAYMENT_OVERRIDE.md",
+      "sha256": "0a11bf8c1650b8235ffb150e1c9c33d12f8554420c8760718447cc439370ba12"
+    },
+    {
+      "path": "api/privacy_http.py",
+      "sha256": "e8624c60007665149f0ac84fca61b787d0111a49fa6d2adb01d77f167300e2db"
+    },
+    {
+      "path": "api/production.py",
+      "sha256": "250e96db0817d9157eb3ccca929555eba5eaad288cfc7128ff9dad997ff0f444"
+    },
+    {
+      "path": "api/pyproject.toml",
+      "sha256": "e2c845251b48a3a2a1eb3e001d26c33f217e89a0550b73b8630b7190eb700538"
+    },
+    {
+      "path": "api/README.md",
+      "sha256": "a43c35490dbc49b6a1a6cad72a12e4c857d9ae8dbd6b1765199d6971b5f3ae38"
+    },
+    {
+      "path": "api/repo/__init__.py",
+      "sha256": "a31ea2e43592e11c65800a59c7428ab10a6c5eb9fe84cd01b4d030baae29581d"
+    },
+    {
+      "path": "api/repo/base.py",
+      "sha256": "586a4d4871729d0634e569d19a32eb8d6b7f928622f251c66ac8b688634536c0"
+    },
+    {
+      "path": "api/repo/codec.py",
+      "sha256": "b67536a20c0b0847651875883a13bfd66cfda17f53614eb5442833b1c4a0e41f"
+    },
+    {
+      "path": "api/repo/firestore.py",
+      "sha256": "85af2f59e27b24fde844f094736164e6cf3c9c2a86a9a54f87dbc31bb8681141"
+    },
+    {
+      "path": "api/repo/local.py",
+      "sha256": "aeb6b2d2dc04c75bb52d0d5e70ba465457fdb5f7e279e35bbd064b15cbd378b2"
+    },
+    {
+      "path": "api/repo/memory.py",
+      "sha256": "89c8703ca245fc59768e14f5fa9ce044c8d27000f59acacbbe865f28cd8b2df2"
+    },
+    {
+      "path": "api/repo/privacy_store.py",
+      "sha256": "a1185ba0cab51c1c88aa2831ef607ef720d5d783add533de29ff790829440b2b"
+    },
+    {
+      "path": "api/requirements.lock",
+      "sha256": "3f1c140304e8e018d7918ce50ce6da890074f1a875d0dc8c07ad42fc0126e44b"
+    },
+    {
+      "path": "api/RESERVATION_EXPIRY.md",
+      "sha256": "dbb6f06ce0bddd07c64b5190f7d94e1cda3a81fa759eeaa9742a45517512ea9a"
+    },
+    {
+      "path": "api/reservation_worker.py",
+      "sha256": "d386b456fb64d9045687de5866c3ba6bf0d6d2e3c3a9ae91c678dd67281575f5"
+    },
+    {
+      "path": "api/schemas.py",
+      "sha256": "df22e266f3059ab2ba4aeef85a88aa9dc7e4cea4213f35617de8be296c713770"
+    },
+    {
+      "path": "api/security/__init__.py",
+      "sha256": "afdcab47ee70b8be6fc840aeefd9a30a378c4da253c57faee40f5a4b4830b479"
+    },
+    {
+      "path": "api/security/admission.py",
+      "sha256": "04fc1af91d028d17e180e6f4cd2862171823a93e9c90cc07f2101492bdab5370"
+    },
+    {
+      "path": "api/security/auth.py",
+      "sha256": "a536e1755b1433b330e20d6109b8a415ba229c45277f1aab5497613ce87019ad"
+    },
+    {
+      "path": "api/security/context.py",
+      "sha256": "106f1be2092d09e514b77a8d290675066bb84f67b5a8f301f3f907787867aa3e"
+    },
+    {
+      "path": "api/security/customer_vault.py",
+      "sha256": "887ac43881c9a5327ad1b168268608589b6f14c633dc93722a9d2fe9aa3e39c5"
+    },
+    {
+      "path": "api/security/emulator.py",
+      "sha256": "e3065f0902ff3bfc6e0b745da6acf6d3c9dec56cb0ed55566563eba76bdbd859"
+    },
+    {
+      "path": "api/security/evidence_cloud.py",
+      "sha256": "70cfd8947220e3f3b8c831280069fe34aab73f4a94f820b738514f87c549caf9"
+    },
+    {
+      "path": "api/security/evidence_emulator.py",
+      "sha256": "4140ba9a73c86859c27d2e5ec9c850c770ab1ef7071c2afc8b3e131ccc644c1c"
+    },
+    {
+      "path": "api/security/evidence_storage.py",
+      "sha256": "0c58aeeb112532df3d41debb98c03a4a38a8012b9ff3b0891b656c26784cff34"
+    },
+    {
+      "path": "api/security/limits.py",
+      "sha256": "e39d27e0f3cf098dbf6a3b4e6d074485cc047e9aeb1196e842c81937518c04b1"
+    },
+    {
+      "path": "api/security/media_retirement.py",
+      "sha256": "94ba1c6da985b8399d7a1e72db9f0a682c0fa6f390b926e585117ef72063d194"
+    },
+    {
+      "path": "api/security/streams.py",
+      "sha256": "6c4f31f4afb4b1c4aeb4dadbbba6266ec1971b9e34ed8f8376a007516a92a8f8"
+    },
+    {
+      "path": "api/security/voice_objects.py",
+      "sha256": "29320d13d9290d6955226269ed6cb70724383dd9afea7b1376c9d47318851ad5"
+    },
+    {
+      "path": "api/SECURITY_LIMITS.md",
+      "sha256": "b93bce50b0574ae92b55c4cdfe5d786e7af8598670b1f80dd774f578a1831593"
+    },
+    {
+      "path": "api/services/__init__.py",
+      "sha256": "62c26839c124851a505e9984264ff9a69773be72eed3457df7839cfcdc44bd60"
+    },
+    {
+      "path": "api/services/commerce.py",
+      "sha256": "5cc45b49cebe0308033c937e7c3cd0910c78738e9659e2f60616d1e41af89fe5"
+    },
+    {
+      "path": "api/services/copilot.py",
+      "sha256": "06d24bb2c4f9f633980626e455f9bdd5bf47db806c5b67182b93401ac0c23010"
+    },
+    {
+      "path": "api/services/customers.py",
+      "sha256": "35173288415dd7cce7003f9b32920c8f1088120e8132848f442af75df9868da2"
+    },
+    {
+      "path": "api/services/evidence.py",
+      "sha256": "b23a98393506becd934d72e204933c0bfaf08678b6ec49941a76b3c26a66e647"
+    },
+    {
+      "path": "api/services/execution.py",
+      "sha256": "971495c56de762016ad13670dbe5c29ba4e1b266d68f10d2f2bb789ce1d85e5e"
+    },
+    {
+      "path": "api/services/findings.py",
+      "sha256": "e1a5a1a3f6d563cebdf7f92ffc7dd24244c1bd064a7f50ece0cc007867ef6ee7"
+    },
+    {
+      "path": "api/services/graph.py",
+      "sha256": "ecaad9187086c663f99dabe2ae7723cf5353b740d3491976220434c35cfbec87"
+    },
+    {
+      "path": "api/services/graph_events.py",
+      "sha256": "877a47dcb6e7e48b406e41f0682fdc29dabefab3ee0f1e34540a711c0fdd048e"
+    },
+    {
+      "path": "api/services/image_validation.py",
+      "sha256": "641098a7ad8519fae96b36da520e6dd21aad85081e47c3f7f16253bcb6f0bb04"
+    },
+    {
+      "path": "api/services/insights.py",
+      "sha256": "2ea3aff960e2f5ae25240dfaeec8f668052c0497e336d259ca1b69974af2a9dc"
+    },
+    {
+      "path": "api/services/intake.py",
+      "sha256": "67e3c9331458a3b84a59c9be58b952d0fcbd64d18713a06d355cfb8e9246afad"
+    },
+    {
+      "path": "api/services/job_handlers.py",
+      "sha256": "779d6c0e305ce569a5b53565276eec8b010df5e9858c229b50ab8642d6e3adde"
+    },
+    {
+      "path": "api/services/jobs.py",
+      "sha256": "a278c5518138193e768e5b1ad943c163af9d3326e08b054bbabf5d0c4d943b3e"
+    },
+    {
+      "path": "api/services/messages.py",
+      "sha256": "425182b525fc66f547e3bd20b11391d5d1849d2579fe25275c8f2e672a699220"
+    },
+    {
+      "path": "api/services/normalization.py",
+      "sha256": "e05a546dce16a879ec8f8fc39344bcedcf6a77612b5b0f91e2dfdf19ab589798"
+    },
+    {
+      "path": "api/services/operations.py",
+      "sha256": "6da48f736bd5588c04926e82bcbd6ac665600264bc5782b495ee454262a17636"
+    },
+    {
+      "path": "api/services/payments.py",
+      "sha256": "f6a09cf91951662f82237a326073f42b31b1a95db8c8e4541c318f8410adc897"
+    },
+    {
+      "path": "api/services/privacy.py",
+      "sha256": "db9b8edf7d6d928335ddeeafe9895052614a7109a70093f3788e373a297bcf5b"
+    },
+    {
+      "path": "api/services/reconciliation.py",
+      "sha256": "b0658a1462c01d3b7d7d1c48378fea9920b0d86e9405d77279ab2560118df59f"
+    },
+    {
+      "path": "api/services/simulator.py",
+      "sha256": "55ed816fbb2d6f8fafb8cd026130b2eae54287f36d89651a17db387d8ad59b25"
+    },
+    {
+      "path": "api/services/statement_csv.py",
+      "sha256": "9f271ccb92f0ddf239239b2b0bb300f675c9c63401d6b5579326a0cc7af5ff92"
+    },
+    {
+      "path": "api/services/voice.py",
+      "sha256": "b46d0f57bd7ed21547647849cc3d867c8d85a2ef1a2e0ba0d65994a997b4b778"
+    },
+    {
+      "path": "api/settings.py",
+      "sha256": "8c28453fd8c7e6e9c5023486e73b1c72de376bfd98ddd6f91c84bf417dabecc0"
+    },
+    {
+      "path": "api/storage.rules",
+      "sha256": "deb2a0ac9bb722ce52ff55d36c9cab56b965f59b45c5d48e80f2126af3dd3482"
+    },
+    {
+      "path": "api/tests/domain/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "api/tests/domain/test_commerce.py",
+      "sha256": "40b67a3e154b371632d041d638f9acc89250f8e8a54eac045467ec5b0896173a"
+    },
+    {
+      "path": "api/tests/domain/test_properties.py",
+      "sha256": "0d9090c1f84fafad72bbcd0c65bf187a4fe37a49e9baf4eff30d27db4a929617"
+    },
+    {
+      "path": "api/tests/test_admission.py",
+      "sha256": "c5ae19feca43da4f4531efce448fbc8acd35a85d11894afff1bf329a3afa41a4"
+    },
+    {
+      "path": "api/tests/test_app.py",
+      "sha256": "7cae604eb5b2c20f7dffc650d0b8f2389a6acef7ba2b4d9c9810373e3c0f5c2a"
+    },
+    {
+      "path": "api/tests/test_audit_remediation.py",
+      "sha256": "fb952cc93c6293cec46d9fec3fbf9b14448286bc538107baa175c53b58323c3f"
+    },
+    {
+      "path": "api/tests/test_backend_completion.py",
+      "sha256": "c5b6c1df05042884b86f0a1fe856911948b9fdeff8870c19062b74b580ed163f"
+    },
+    {
+      "path": "api/tests/test_backend_completion_http.py",
+      "sha256": "1a4cc7345d2849f629cd56143050c8b20081e8b7b62dbb27880eb4f8ef0fb900"
+    },
+    {
+      "path": "api/tests/test_backend_owned_features.py",
+      "sha256": "cae705a8ede6738c37bdfed1a09a6bc5fab5ec8b817adbd65498de37d6253515"
+    },
+    {
+      "path": "api/tests/test_backend_tools.py",
+      "sha256": "647478e8a4a81507cc15927716f21177b4fe542c1e3617f1299cdaf1460c1673"
+    },
+    {
+      "path": "api/tests/test_bootstrap.py",
+      "sha256": "a3e3c9b8383d3643351d379ddcf9a52f82928f727d65e11aca1cfdbae8874520"
+    },
+    {
+      "path": "api/tests/test_catalog_http.py",
+      "sha256": "bda213bb04e86e23ed9fc0c5650f302c75ecf7aa91e9756f602f29ba26195d8a"
+    },
+    {
+      "path": "api/tests/test_catalog_management.py",
+      "sha256": "ba68b82c5564640b4d30bd8ba513b4ad7d851eb0f75fe80c573fdc1c8a8ef7ce"
+    },
+    {
+      "path": "api/tests/test_cloud_adapter.py",
+      "sha256": "8ae64f25243b6741d901ae6d17fafa0321444cc2d51c6fbb3d9949ca2f08f253"
+    },
+    {
+      "path": "api/tests/test_contract_static.py",
+      "sha256": "30383f6fdff5a0b6544537ea365045be9539fa199d162d3dc802e41acbef2576"
+    },
+    {
+      "path": "api/tests/test_conversation_reads.py",
+      "sha256": "05fc53b306ededfaf114faa3f25f8d9d3eb7e79405a872ee2c1e07dce2270db4"
+    },
+    {
+      "path": "api/tests/test_conversation_reads_http.py",
+      "sha256": "0131ffbb33b06bf4d27618a78723ac8434657d8ff4f478411f3cd9fc87b90c40"
+    },
+    {
+      "path": "api/tests/test_evidence.py",
+      "sha256": "c077c3ce6db9d1c148daeb1805906a50d04462b44a6c296c47d4dd035d88333a"
+    },
+    {
+      "path": "api/tests/test_evidence_http.py",
+      "sha256": "6ab314ef8f1ab68c1aea665f0f8f55802dabb24b114f9e55d364c5e5d5e6edf2"
+    },
+    {
+      "path": "api/tests/test_evidence_validation_extra.py",
+      "sha256": "3ee4d8987a11c59947a6db12133a52fd0c7c7d64b239cdf13646a63e3741643d"
+    },
+    {
+      "path": "api/tests/test_firestore_nested_query.py",
+      "sha256": "f7815cb322717517497fb91eac4274ff2c50cb176f6bc3763aba4b7241a3cd49"
+    },
+    {
+      "path": "api/tests/test_firestore_unit.py",
+      "sha256": "af3274bf3e8fd390aa23ea06d390d04e491d02ed3d8c921bad0acde5e64ca5ef"
+    },
+    {
+      "path": "api/tests/test_graph.py",
+      "sha256": "09962b8b9752e4c53fb7ff87f0e71d8355a9f6749d0d42d049096ed67d151d0f"
+    },
+    {
+      "path": "api/tests/test_graph_http.py",
+      "sha256": "fa7ffaa9488df991ca70d96450984800011d3019cd4dd4e266f817f8399b6a0d"
+    },
+    {
+      "path": "api/tests/test_http_contract.py",
+      "sha256": "a7ac6cb6ad46eda9657716217d6f2c2d0d0e1d57df4ba59aca0910575cc655b3"
+    },
+    {
+      "path": "api/tests/test_jobs.py",
+      "sha256": "99f97d24e10dc543c5373bbd24a1c1d73feaedaf975a75df1cd254e1b675312e"
+    },
+    {
+      "path": "api/tests/test_jobs_http.py",
+      "sha256": "e1f6e8a95c733998e2b293abad2300217e274b863305c9798577addea214a91a"
+    },
+    {
+      "path": "api/tests/test_limits.py",
+      "sha256": "4291ca54e0c07219b6f1588007baa96d00cb647858a6d3eb6c1e514ad9a1f324"
+    },
+    {
+      "path": "api/tests/test_limits_http.py",
+      "sha256": "78689408185b29df7c1945f8ee1a7c3c10c16a31aba8d073063aed8a506954b8"
+    },
+    {
+      "path": "api/tests/test_messages.py",
+      "sha256": "92ac70484e1ce889a3716db3cb030f3b8f81c4cdea2a80aa5df1f22017e62bda"
+    },
+    {
+      "path": "api/tests/test_messages_http.py",
+      "sha256": "db32aa379ce6ad7ea6c4b8a89b648d1025ed373eb818d4c757b0990144c31808"
+    },
+    {
+      "path": "api/tests/test_operations_completion.py",
+      "sha256": "8723a39b8cf2e1b1209d1ddc88d0e0e57eeb9be99b2fef51bf47f4846e638f77"
+    },
+    {
+      "path": "api/tests/test_payment_override.py",
+      "sha256": "32f815305834c50e8f1d4919995e795299cdc7ccde11e79bbdb47c13d101ec48"
+    },
+    {
+      "path": "api/tests/test_payment_override_http.py",
+      "sha256": "6640c30e445eb02a356f1b82ee7c00548ac42830b81b34df0845d10aecb7e3cc"
+    },
+    {
+      "path": "api/tests/test_payments.py",
+      "sha256": "b1fa1fe4147748b6fd71bf0752ac6d000126842397311f5f8573bc4b9cac2c1d"
+    },
+    {
+      "path": "api/tests/test_receipt_intake.py",
+      "sha256": "a49e8bc8e4149b879c818d217b86e23bc4d083de7b1dd89d6f4113dc762d909f"
+    },
+    {
+      "path": "api/tests/test_repeat_audit.py",
+      "sha256": "3f9e038b12be6007b27817065d84048d76d95560443bd6d3dba4d788f30d7e93"
+    },
+    {
+      "path": "api/tests/test_reservation_expiry.py",
+      "sha256": "2f8f987974d1de984039829cf6f68064083f044ddac78183d82e753dfd6203e3"
+    },
+    {
+      "path": "api/tests/test_reservation_settings_http.py",
+      "sha256": "61036f3900bf8182c5d80027725b796ddea23968da1950fa9a6bc054855e2258"
+    },
+    {
+      "path": "api/tests/test_security_gate_integrity.py",
+      "sha256": "ee3cb1f9f2868d6d438e887c9383cce14e063b040f4201ddd57690a1663a6739"
+    },
+    {
+      "path": "api/tests/test_statements.py",
+      "sha256": "c1e961412a35e2dcc8576ea2e7925c3f715ebd1c009c7881be2050c1b9651fd3"
+    },
+    {
+      "path": "api/tests/test_third_audit.py",
+      "sha256": "0fc2022be8dc32468280f3cf2073d3271ff41cb9a8a0ba189cc25bfc858258a6"
+    },
+    {
+      "path": "api/tests/test_voice.py",
+      "sha256": "be59939666c91d7a86b8e54ab3eef81dad818ce513bdb7d7c59e9cd6b6b233d4"
+    },
+    {
+      "path": "api/voice_contracts.py",
+      "sha256": "cd4070d3476187267ae3529c18ce52ce9b2c5b7186b5c3c94fe985a209ae964e"
+    },
+    {
+      "path": "api/voice_http.py",
+      "sha256": "4cfb4f72585396358f8cfc748e9045d0b9c9d04a64cd7a5e107a0c6a5a62fb81"
+    },
+    {
+      "path": "api/worker.py",
+      "sha256": "53f33fe8c88e4d214af9bb253eda85898bdd5548038b98f52993aef86deb1c21"
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha256": "003658b4a9017705407baaca1ffdf8c75a0fb93cd30a1e4f7a9fab93710d9b75"
+    },
+    {
+      "path": "scripts/backend_security.py",
+      "sha256": "0fc4fb388ab240f047ecdb9f5608278299c347c0235e2e6bb2718b3c8230a494"
+    },
+    {
+      "path": "scripts/iteration.py",
+      "sha256": "2834c22a7363a07205af5b2396ccb8c70ac910f451b87d00676f26652af859ff"
+    },
+    {
+      "path": "scripts/project.py",
+      "sha256": "f10666ad1d2cc47d1d66c519c069cc5f6ad8a7c9d0cc93cc8c53e6b18552160e"
+    }
+  ]
+}
