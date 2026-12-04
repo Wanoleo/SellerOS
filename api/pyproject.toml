@@ -5,7 +5,7 @@ requires-python = ">=3.14"
 dependencies = ["fastapi", "pydantic>=2,<3", "pydantic-settings>=2,<3", "uvicorn", "Pillow==13.0.0", "cryptography>=46"]
 
 [build-system]
-requires = ["setuptools>=77"]
+requires = ["setuptools>=84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
