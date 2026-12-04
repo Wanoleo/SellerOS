@@ -17,7 +17,7 @@ api = "."
 [project.optional-dependencies]
 dev = ["pytest", "httpx", "ruff", "mypy", "hypothesis", "pytest-repeat"]
 firebase = ["firebase-admin"]
-security = ["pip-audit==2.9.0"]
+security = ["pip-audit==2.10.1"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
